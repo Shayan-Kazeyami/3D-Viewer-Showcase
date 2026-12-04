@@ -14,5 +14,29 @@
     "file": "stages/05-meridian-r4.glb",
     "poster": "stages/05-meridian-r4.webp",
     "bytes": 14261504
+  },
+  {
+    "id": "stage-basalt-r4",
+    "title": "Basalt Keynote",
+    "revision": "R4 review preview",
+    "file": "stages/03-basalt-r4.glb",
+    "poster": "stages/03-basalt-r4.webp",
+    "bytes": 20814612
+  },
+  {
+    "id": "stage-ribbon-r4",
+    "title": "Ribbon Runway",
+    "revision": "R4 review preview",
+    "file": "stages/04-ribbon-r4.glb",
+    "poster": "stages/04-ribbon-r4.webp",
+    "bytes": 23643904
+  },
+  {
+    "id": "stage-saffron-r4",
+    "title": "Saffron Courtyard",
+    "revision": "R4 review preview",
+    "file": "stages/06-saffron-r4.glb",
+    "poster": "stages/06-saffron-r4.webp",
+    "bytes": 21961876
   }
 ]
