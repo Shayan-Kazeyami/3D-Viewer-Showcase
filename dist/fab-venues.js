@@ -252,7 +252,18 @@ export const FAB_VENUES = [
     "file": "fab/fabv17-ecb8b53aa5ef.glb",
     "poster": "fab/fabv17.webp",
     "bytes": 522712,
-    "sha": "ecb8b53aa5efe0360000da2d7f80e2be092c98cdb8408a4d5f3f1b8f30b7ab16"
+    "sha": "ecb8b53aa5efe0360000da2d7f80e2be092c98cdb8408a4d5f3f1b8f30b7ab16",
+    "versions": [
+      {
+        "key": "w02-monitors",
+        "label": "W02 · Tracking monitor alignment (desktop review)",
+        "revision": "W02 · Tracking monitor alignment",
+        "file": "fab/fabv17-c995d0534d7a.glb",
+        "poster": "fab/fabv17-474801b716b5.webp",
+        "bytes": 522704,
+        "sha": "c995d0534d7adc61a533e100ddbdc68cf04dd6d305eb9535f8c8cc7c7518e48a"
+      }
+    ]
   },
   {
     "id": "fabv18",
