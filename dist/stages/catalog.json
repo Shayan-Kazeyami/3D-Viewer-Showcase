@@ -6,5 +6,13 @@
     "file": "stages/08-tidewell-r4.glb",
     "poster": "stages/08-tidewell-r4.webp",
     "bytes": 21764208
+  },
+  {
+    "id": "stage-meridian-r4",
+    "title": "Meridian Gallery",
+    "revision": "R4 review preview",
+    "file": "stages/05-meridian-r4.glb",
+    "poster": "stages/05-meridian-r4.webp",
+    "bytes": 14261504
   }
 ]
