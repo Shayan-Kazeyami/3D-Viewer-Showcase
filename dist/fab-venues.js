@@ -150,6 +150,15 @@ export const FAB_VENUES = [
         "poster": "fab/fabv10-73614ae1c88e.webp",
         "bytes": 5562376,
         "sha": "1ed044d3c14ba30aa47a8aee9af795b934d31b6af40646eeec94f6133b8ce580"
+      },
+      {
+        "key": "r02",
+        "label": "R02 - Wayfinding (desktop review)",
+        "revision": "R02 - Three Stops wayfinding",
+        "file": "fab/fabv10-1ebd1b7f4053.glb",
+        "poster": "fab/fabv10-c6032e968f3a.webp",
+        "bytes": 5617328,
+        "sha": "1ebd1b7f405308893a960c46289c143f61f26c5180136fa0963e09d63315564a"
       }
     ]
   },
