@@ -45,6 +45,15 @@ export const FAB_VENUES = [
         "poster": "fab/fabv03-291354d9b72f.webp",
         "bytes": 4507616,
         "sha": "9424367c8eabee270483765f8540dd0c94199f1e294fc1d774cd2ff289f2b20d"
+      },
+      {
+        "key": "r02",
+        "label": "R02 - Material study (desktop review)",
+        "revision": "R02 - Last Set neutral material study",
+        "file": "fab/fabv03-6267890964cf.glb",
+        "poster": "fab/fabv03-125b26318eef.webp",
+        "bytes": 4508588,
+        "sha": "6267890964cfed9eae375bbd9fff3104d3139917dcbfe32c98dd013f91318485"
       }
     ]
   },
