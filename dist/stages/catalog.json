@@ -38,5 +38,13 @@
     "file": "stages/06-saffron-r4.glb",
     "poster": "stages/06-saffron-r4.webp",
     "bytes": 21961876
+  },
+  {
+    "id": "stage-strata-r4",
+    "title": "Strata Screening Theater",
+    "revision": "R4 review preview",
+    "file": "stages/11-strata-r4.glb",
+    "poster": "stages/11-strata-r4.webp",
+    "bytes": 24964972
   }
 ]
