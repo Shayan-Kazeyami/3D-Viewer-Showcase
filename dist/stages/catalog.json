@@ -110,5 +110,13 @@
     "file": "stages/15-prism-r4.glb",
     "poster": "stages/15-prism-r4.webp",
     "bytes": 22850676
+  },
+  {
+    "id": "stage-aureline-r4",
+    "title": "Aureline Motor Gallery",
+    "revision": "R4 static orbit review preview",
+    "file": "stages/01-aureline-r4.glb",
+    "poster": "stages/01-aureline-r4.webp",
+    "bytes": 24936248
   }
 ]
