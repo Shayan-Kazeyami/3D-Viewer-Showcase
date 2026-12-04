@@ -46,7 +46,31 @@ try {
  slot.append(renderer.domElement);controls=new OrbitControls(camera,renderer.domElement);
  controls.enableDamping=true;
 } catch { renderer=null; }
-function dispose(root){const geos=new Set(),mats=new Set();root.traverse(o=>{if(o.geometry)geos.add(o.geometry);if(o.material)for(const m of [].concat(o.material))mats.add(m);});for(const g of geos)g.dispose();for(const m of mats)m.dispose();}
+const textureRefs=(o,into)=>{
+ if(!o.material)return;
+ for(const m of [].concat(o.material)){
+  for(const v of Object.values(m))if(v?.isTexture)into.add(v);
+  for(const u of Object.values(m.uniforms||{}))
+   for(const v of [].concat(u.value))if(v?.isTexture)into.add(v);
+ }
+};
+const releasedTextures=new WeakSet(), releasedInstances=new WeakSet();
+function dispose(root){
+ const geos=new Set(),mats=new Set(),tex=new Set(),inst=new Set(),keep=new Set();
+ // Caller removes an outgoing root. A stale root was never attached. Preserve app ownership
+ // and any identity still used by the live root (late parse must not evict active textures).
+ for(const t of [scene.background,scene.environment])if(t?.isTexture)keep.add(t);
+ scene.traverse(o=>textureRefs(o,keep));
+ root.traverse(o=>{
+  if(o.geometry)geos.add(o.geometry);
+  if(o.material)for(const m of [].concat(o.material))mats.add(m);
+  if(o.isInstancedMesh)inst.add(o);
+  textureRefs(o,tex);
+ });
+ for(const o of inst)if(!releasedInstances.has(o)){o.dispose();releasedInstances.add(o);}
+ for(const g of geos)g.dispose();for(const m of mats)m.dispose();
+ for(const t of tex)if(!keep.has(t)&&!releasedTextures.has(t)){t.dispose();releasedTextures.add(t);}
+}
 function resize(){if(!renderer)return;camera.aspect=stage.clientWidth/Math.max(stage.clientHeight,1);camera.updateProjectionMatrix();renderer.setSize(stage.clientWidth,stage.clientHeight,false);}
 new ResizeObserver(resize).observe(stage);
 function frame(){if(!home||!controls)return;const [point,size]=home;const f=T.MathUtils.degToRad(camera.fov/2);const dist=(size*.53/Math.tan(Math.atan(Math.tan(f)*Math.min(1,camera.aspect))))*1.14;camera.position.copy(point).addScaledVector(new T.Vector3(1,.77,1.27).normalize(),dist);camera.near=Math.max(.01,dist/1000);camera.far=dist*36;camera.updateProjectionMatrix();controls.target.copy(point);controls.minDistance=dist*.12;controls.maxDistance=dist*6;controls.update();}
