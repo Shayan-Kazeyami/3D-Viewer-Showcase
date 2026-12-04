@@ -1,0 +1,43 @@
+import * as T from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { FAB_VENUES } from './fab-venues.js';
+const el = id => document.getElementById(id);
+const [stage,slot,select,poster,name,rev,notice,metrics] = ['stage','canvas-slot','venues','poster','name','revision','notice','metrics'].map(el);
+for(const v of FAB_VENUES){const option = document.createElement('option');option.value=v.id;option.textContent=v.title;select.add(option);}
+let renderer, model, serial=0, loadedBytes=0, home=null, preset=false;
+const scene=new T.Scene();scene.background=new T.Color(0x23343e);
+const camera=new T.PerspectiveCamera(43,1,.025,300);
+const hemi=new T.HemisphereLight(0xe6f3ff,0x9d7b67,2.15);
+const key=new T.DirectionalLight(0xffe9db,2.5);key.position.set(5,8,4);
+const fill=new T.DirectionalLight(0xc8d9ff,1.1);fill.position.set(-4,3,-5);
+scene.add(hemi,key,fill);
+let controls;
+try {
+ renderer=new T.WebGLRenderer({antialias:true,alpha:false,powerPreference:'high-performance'});
+ renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.setPixelRatio(Math.min(devicePixelRatio,1.75));
+ slot.append(renderer.domElement);controls=new OrbitControls(camera,renderer.domElement);
+ controls.enableDamping=true;
+} catch { renderer=null; }
+function dispose(root){const geos=new Set(),mats=new Set();root.traverse(o=>{if(o.geometry)geos.add(o.geometry);if(o.material)for(const m of [].concat(o.material))mats.add(m);});for(const g of geos)g.dispose();for(const m of mats)m.dispose();}
+function resize(){if(!renderer)return;camera.aspect=stage.clientWidth/Math.max(stage.clientHeight,1);camera.updateProjectionMatrix();renderer.setSize(stage.clientWidth,stage.clientHeight,false);}
+new ResizeObserver(resize).observe(stage);
+function frame(){if(!home||!controls)return;const [point,size]=home;const f=T.MathUtils.degToRad(camera.fov/2);const dist=(size*.53/Math.tan(Math.atan(Math.tan(f)*Math.min(1,camera.aspect))))*1.14;camera.position.copy(point).addScaledVector(new T.Vector3(1,.77,1.27).normalize(),dist);camera.near=Math.max(.01,dist/1000);camera.far=dist*36;camera.updateProjectionMatrix();controls.target.copy(point);controls.minDistance=dist*.12;controls.maxDistance=dist*6;controls.update();}
+const loader=new GLTFLoader();
+async function show(id){
+ const v=FAB_VENUES.find(x=>x.id===id)||FAB_VENUES[0];select.value=v.id;const current=++serial;
+ name.textContent=v.title;rev.textContent=v.revision+' · Concept preview';poster.src=v.poster;poster.hidden=false;slot.hidden=true;home=null;loadedBytes=0;
+ if(model){scene.remove(model);dispose(model);model=null;}
+ if(!renderer){notice.textContent='3D is unavailable on this device. Showing the preview image.';return;}
+ notice.textContent='Loading 3D…';
+ try {const result=await loader.loadAsync('./'+v.file);if(current!==serial){dispose(result.scene);return;}model=result.scene;const box=new T.Box3().setFromObject(model);if(box.isEmpty())throw Error('Empty venue');const point=box.getCenter(new T.Vector3()),size=box.getSize(new T.Vector3()).length();home=[point,size];scene.add(model);poster.hidden=true;slot.hidden=false;notice.textContent='';loadedBytes=v.bytes;frame();stage.dataset.venue=v.id;}catch(e){if(current===serial){notice.textContent='3D could not load. Showing the preview image.';console.error('Venue load failed',e);}}
+}
+select.addEventListener('change',()=>{const u=new URL(location.href);u.searchParams.set('venue',select.value);history.replaceState({},'',u);show(select.value);});
+el('light').onclick=()=>{preset=!preset;hemi.intensity=preset?1.35:2.15;key.intensity=preset?3.25:2.5;fill.intensity=preset?.65:1.1;key.color.set(preset?0xffd2a8:0xffe9db);el('light').textContent=preset?'Warm light':'Studio light';el('light').setAttribute('aria-pressed',String(preset));};
+el('reset').onclick=frame;
+el('stats').onclick=()=>{metrics.hidden=!metrics.hidden;el('stats').setAttribute('aria-pressed',String(!metrics.hidden));};
+el('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else if(stage.requestFullscreen)await stage.requestFullscreen();}catch{notice.textContent='Fullscreen isn’t supported here.';}};
+if(!stage.requestFullscreen)el('full').hidden=true;
+let frames=0,old=performance.now();resize();
+if(renderer)renderer.setAnimationLoop(t=>{if(!model)return;controls.update();renderer.render(scene,camera);frames++;if(t-old>=750){if(!metrics.hidden){const info=renderer.info;metrics.textContent=[Math.round(1000*frames/(t-old))+' FPS',info.render.calls+' draw calls',info.render.triangles.toLocaleString()+' triangles',info.memory.textures+' GPU textures',(loadedBytes/1e6).toFixed(2)+' MB GLB'].join('\n');}old=t;frames=0;}});
+show(new URLSearchParams(location.search).get('venue'));

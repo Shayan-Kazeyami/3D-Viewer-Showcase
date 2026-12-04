@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore 18 original 3D environment concepts by Kazeyami.">
+<title>Kazeyami | Venue Concepts</title>
+<link rel="stylesheet" href="./viewer.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.min.js","three/addons/":"./vendor/three/examples/jsm/"}}</script>
+<script type="module" src="./viewer.js"></script>
+</head><body>
+<main id="stage" aria-label="3D venue preview">
+ <img id="poster" alt="" hidden><div id="canvas-slot"></div>
+ <header><span class="mark" aria-hidden="true"></span><div><b>KAZEYAMI</b><small>VENUE CONCEPTS</small></div><span id="count">18 concepts</span></header>
+ <section class="info"><h1 id="name">Venue concepts</h1><p id="revision"></p><div id="notice" role="status"></div></section>
+ <nav aria-label="Viewer controls"><label for="venues">Venue</label><select id="venues"></select><button id="light" type="button" aria-pressed="false">Studio light</button><button id="reset" type="button">Reset view</button><button id="stats" type="button" aria-pressed="false">Stats</button><button id="full" type="button">Fullscreen</button></nav>
+ <aside id="metrics" hidden></aside>
+ <div class="hint">Drag to orbit · Pinch or scroll to zoom</div>
+</main></body></html>
