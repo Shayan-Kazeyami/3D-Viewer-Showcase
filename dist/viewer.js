@@ -72,7 +72,104 @@ function dispose(root){
  for(const t of tex)if(!keep.has(t)&&!releasedTextures.has(t)){t.dispose();releasedTextures.add(t);}
 }
 function resize(){if(!renderer)return;camera.aspect=stage.clientWidth/Math.max(stage.clientHeight,1);camera.updateProjectionMatrix();renderer.setSize(stage.clientWidth,stage.clientHeight,false);}
-new ResizeObserver(resize).observe(stage);
+// Private opt-in square-pixel framing for one admitted Switchback model only.
+const scenicGallery={
+ key:'fabv15-scenic-r01',
+ cssToken:'fabv15-scenic-css-r02',
+ id:'fabv15',
+ file:'fab/fabv15-ad28dd3b7159.glb',
+ sha:'ad28dd3b715998c82613bef0452f6aed70a8f42d0cb46e4600d1862c4ac87611',
+ revision:'W01 · Traverse gallery',
+ eye:[-1.13,1.60,-4.40],target:[4.80,1.79,-8.55],up:[0,1,0],
+ fov:43,near:.025,far:300,
+};
+let scenicEligible=false,scenicAvailable=false,scenicReturn=null;
+const scenicToggle=document.createElement('button');
+scenicToggle.id='scenic-gallery';
+scenicToggle.type='button';
+scenicToggle.hidden=true;
+scenicToggle.textContent='Scenic gallery view';
+scenicToggle.setAttribute('aria-controls','canvas-slot');
+el('reset').after(scenicToggle);
+function scenicSize(){
+ const k=Math.floor(Math.min(stage.clientWidth/3,stage.clientHeight/2));
+ return {width:3*k,height:2*k};
+}
+function syncScenicButton(){
+ scenicToggle.hidden=!scenicAvailable;
+ stage.classList.toggle('has-scenic-toggle',scenicAvailable);
+ scenicToggle.disabled=scenicAvailable&&scenicSize().width<390;
+ scenicToggle.textContent=scenicReturn?'Overview':scenicToggle.disabled?'Scenic gallery unavailable':'Scenic gallery view';
+ scenicToggle.title=scenicToggle.disabled?'Scenic gallery needs a viewport at least 390 × 260 pixels.':'';
+}
+function scenicAllowed(v,version){
+ return version==='default'&&v.id===scenicGallery.id&&v.file===scenicGallery.file&&v.sha===scenicGallery.sha&&v.revision===scenicGallery.revision;
+}
+// The two unversioned assets can be cached independently. Never enter Scenic while
+// the matching containment rule is absent; if it disappears, restore stock Overview.
+function refreshScenicAdmission(){
+ const wasAvailable=scenicAvailable;
+ scenicAvailable=scenicEligible&&getComputedStyle(stage).getPropertyValue('--kz-fabv15-scenic-css').trim()===scenicGallery.cssToken;
+ // Resize may temporarily measure bare HTML during a live stylesheet replacement.
+ // Reapply the saved Overview pose, not a new frame computed on that transient size.
+ if(!scenicAvailable&&scenicReturn){
+  const savedOverview=scenicReturn;
+  leaveScenic();resize();applyPose(savedOverview);
+ }
+ if(wasAvailable!==scenicAvailable)syncScenicButton();
+}
+function onScenicStylesheetSignal(event){
+ if(event.target instanceof HTMLLinkElement&&event.target.relList.contains('stylesheet'))refreshScenicAdmission();
+}
+document.head.addEventListener('load',onScenicStylesheetSignal,true);
+document.head.addEventListener('error',onScenicStylesheetSignal,true);
+new MutationObserver(()=>{if(scenicEligible)refreshScenicAdmission();}).observe(document.head,{
+ childList:true,subtree:true,attributes:true,attributeFilter:['href','rel','media','disabled'],
+});
+function fitScenic(size){
+ camera.aspect=1.5;camera.updateProjectionMatrix();
+ slot.style.setProperty('--scenic-width',size.width+'px');
+ slot.style.setProperty('--scenic-height',size.height+'px');
+ renderer.setSize(size.width,size.height,false);
+}
+function leaveScenic(){
+ if(!scenicReturn)return false;
+ const prev=scenicReturn;scenicReturn=null;
+ settleWithoutMomentum();
+ camera.fov=prev.fov;camera.zoom=prev.zoom;camera.near=prev.near;camera.far=prev.far;
+ camera.up.copy(prev.up);controls.minDistance=prev.minDistance;controls.maxDistance=prev.maxDistance;
+ delete stage.dataset.scenicView;
+ slot.style.removeProperty('--scenic-width');
+ slot.style.removeProperty('--scenic-height');
+ return true;
+}
+function enterScenic(){
+ refreshScenicAdmission();
+ if(!scenicAvailable||scenicToggle.disabled||!model||!renderer||!controls)return;
+ const size=scenicSize();if(size.width<390)return;
+ settleWithoutMomentum();
+ scenicReturn={...takePose(),up:camera.up.clone()};
+ const p=scenicGallery;
+ camera.position.fromArray(p.eye);controls.target.fromArray(p.target);camera.up.fromArray(p.up);
+ camera.fov=p.fov;camera.zoom=1;camera.near=p.near;camera.far=p.far;
+ const radius=camera.position.distanceTo(controls.target);
+ controls.minDistance=.75*radius;controls.maxDistance=2*radius;
+ stage.dataset.scenicView=p.key;
+ fitScenic(size);controls.update();syncScenicButton();
+}
+function resizeActiveView(){
+ if(!renderer)return;
+ if(scenicEligible)refreshScenicAdmission();
+ if(scenicReturn){
+  const size=scenicSize();
+  if(size.width>=390){fitScenic(size);syncScenicButton();return;}
+  leaveScenic();resize();frame();syncScenicButton();return;
+ }
+ resize();
+ if(scenicAvailable)syncScenicButton();
+}
+scenicToggle.addEventListener('click',()=>{if(scenicReturn)resetView();else enterScenic();});
+new ResizeObserver(resizeActiveView).observe(stage);
 function frame(){if(!home||!controls)return;const [point,size]=home;const f=T.MathUtils.degToRad(camera.fov/2);const dist=(size*.53/Math.tan(Math.atan(Math.tan(f)*Math.min(1,camera.aspect))))*1.14;camera.position.copy(point).addScaledVector(new T.Vector3(1,.77,1.27).normalize(),dist);camera.near=Math.max(.01,dist/1000);camera.far=dist*36;camera.updateProjectionMatrix();controls.target.copy(point);controls.minDistance=dist*.12;controls.maxDistance=dist*6;controls.update();}
 const loader=new GLTFLoader();
 const versionSelect=el('version-select');
@@ -113,11 +210,14 @@ function applyPose(p){
  camera.updateProjectionMatrix();controls.update();
 }
 function resetView(){
+ if(leaveScenic()){resize();syncScenicButton();}
  if(comparisonPending){comparisonPending.pose=null;comparisonPending.reset=true;}
  if(controls&&(displayedComparison||comparisonPending))settleWithoutMomentum();
  frame();
 }
 async function show(id,wanted){
+ if(leaveScenic())resize();
+ scenicEligible=false;refreshScenicAdmission();
  const base=models.find(x=>x.id===id)||FAB_VENUES[0],pick=setVersion(base,wanted);
  const v=pick?{...base,...pick}:base;const version=pick?.key||'default';
  const compare=isComparable(base.id,version,v.sha);
@@ -136,7 +236,8 @@ async function show(id,wanted){
  if(compare&&pending?.pose) applyPose(pending.pose);
  else {if(compare&&(pose||pending?.reset))settleWithoutMomentum();frame();}
  displayedComparison=compare?version:null;
- stage.dataset.venue=v.id;stage.dataset.version=version;}catch(e){if(current===serial){comparisonPending=null;displayedComparison=null;notice.textContent='3D could not load. Showing the preview image.';console.error('Venue load failed',e);}}
+ stage.dataset.venue=v.id;stage.dataset.version=version;
+ scenicEligible=scenicAllowed(v,version);refreshScenicAdmission();}catch(e){if(current===serial){comparisonPending=null;displayedComparison=null;notice.textContent='3D could not load. Showing the preview image.';console.error('Venue load failed',e);}}
 }
 function setURL(seen,version){
  const u=new URL(location.href);u.searchParams.set('venue',seen);
