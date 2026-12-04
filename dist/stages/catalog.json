@@ -94,5 +94,21 @@
     "file": "stages/13-helio-r4.glb",
     "poster": "stages/13-helio-r4.webp",
     "bytes": 23929652
+  },
+  {
+    "id": "stage-gilded-r4",
+    "title": "Gilded Vault",
+    "revision": "R4 review preview",
+    "file": "stages/14-gilded-r4.glb",
+    "poster": "stages/14-gilded-r4.webp",
+    "bytes": 12872132
+  },
+  {
+    "id": "stage-prism-r4",
+    "title": "Prism Exchange",
+    "revision": "R4 review preview",
+    "file": "stages/15-prism-r4.glb",
+    "poster": "stages/15-prism-r4.webp",
+    "bytes": 22850676
   }
 ]
