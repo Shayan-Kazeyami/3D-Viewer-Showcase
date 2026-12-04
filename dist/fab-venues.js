@@ -6,7 +6,18 @@ export const FAB_VENUES = [
     "file": "fab/fabv01-d487533d4c75.glb",
     "poster": "fab/fabv01-c75b4385cd3e.webp",
     "bytes": 8978552,
-    "sha": "d487533d4c758423f7959e083790e88ea9bef6a8b28e1217244ea72226fd3556"
+    "sha": "d487533d4c758423f7959e083790e88ea9bef6a8b28e1217244ea72226fd3556",
+    "versions": [
+      {
+        "key": "r01",
+        "label": "R01 - Stool and backbar (desktop review)",
+        "revision": "R01 - Fitted stools and backbar",
+        "file": "fab/fabv01-54b4b11aa8d8.glb",
+        "poster": "fab/fabv01-bd6bec0f3138.webp",
+        "bytes": 9943468,
+        "sha": "54b4b11aa8d806e2e3ad6fd02e873d0d265477f89fcac19715e82230b2fb298c"
+      }
+    ]
   },
   {
     "id": "fabv02",
@@ -24,7 +35,18 @@ export const FAB_VENUES = [
     "file": "fab/fabv03-0bf7ed353800.glb",
     "poster": "fab/fabv03-92e712549f7b.webp",
     "bytes": 4502860,
-    "sha": "0bf7ed353800c8ebcb7a417acab433f0405f9d0184c28b8ab3090e4d5ef8f96c"
+    "sha": "0bf7ed353800c8ebcb7a417acab433f0405f9d0184c28b8ab3090e4d5ef8f96c",
+    "versions": [
+      {
+        "key": "r01",
+        "label": "R01 - Stage detail (desktop review)",
+        "revision": "R01 - After-hours Velvet stage detail",
+        "file": "fab/fabv03-9424367c8eab.glb",
+        "poster": "fab/fabv03-291354d9b72f.webp",
+        "bytes": 4507616,
+        "sha": "9424367c8eabee270483765f8540dd0c94199f1e294fc1d774cd2ff289f2b20d"
+      }
+    ]
   },
   {
     "id": "fabv04",
@@ -87,7 +109,18 @@ export const FAB_VENUES = [
     "file": "fab/fabv10-c2e550a55584.glb",
     "poster": "fab/fabv10-cf5367b8558e.webp",
     "bytes": 2298920,
-    "sha": "c2e550a55584704f1ad2050f21d8789032d374bc46e2b6c73ee9194fefe5ad95"
+    "sha": "c2e550a55584704f1ad2050f21d8789032d374bc46e2b6c73ee9194fefe5ad95",
+    "versions": [
+      {
+        "key": "r01",
+        "label": "R01 - Counter detail (desktop review)",
+        "revision": "R01 - Pastry case and counter detail",
+        "file": "fab/fabv10-1ed044d3c14b.glb",
+        "poster": "fab/fabv10-73614ae1c88e.webp",
+        "bytes": 5562376,
+        "sha": "1ed044d3c14ba30aa47a8aee9af795b934d31b6af40646eeec94f6133b8ce580"
+      }
+    ]
   },
   {
     "id": "fabv11",
