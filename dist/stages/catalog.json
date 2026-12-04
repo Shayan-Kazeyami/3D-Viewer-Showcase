@@ -46,5 +46,29 @@
     "file": "stages/11-strata-r4.glb",
     "poster": "stages/11-strata-r4.webp",
     "bytes": 24964972
+  },
+  {
+    "id": "stage-relay-r4",
+    "title": "Relay Arena",
+    "revision": "R4 review preview",
+    "file": "stages/02-relay-r4.glb",
+    "poster": "stages/02-relay-r4.webp",
+    "bytes": 23439240
+  },
+  {
+    "id": "stage-canopy-r4",
+    "title": "Canopy Forum",
+    "revision": "R4 review preview",
+    "file": "stages/07-canopy-r4.glb",
+    "poster": "stages/07-canopy-r4.webp",
+    "bytes": 24090728
+  },
+  {
+    "id": "stage-aperture-r4",
+    "title": "Aperture Broadcast Set",
+    "revision": "R4 review preview",
+    "file": "stages/10-aperture-r4.glb",
+    "poster": "stages/10-aperture-r4.webp",
+    "bytes": 22371668
   }
 ]
