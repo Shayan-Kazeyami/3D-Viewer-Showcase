@@ -97,7 +97,7 @@ async function show(id,wanted){
  if(model){scene.remove(model);dispose(model);model=null;}
  if(!renderer){notice.textContent='3D is unavailable on this device. Showing the preview image.';return;}
  notice.textContent='Loading 3D…';
- try {const result=await loader.loadAsync('./'+v.file);if(current!==serial){dispose(result.scene);return;}model=result.scene;const box=new T.Box3().setFromObject(model);if(box.isEmpty())throw Error('Empty venue');const point=box.getCenter(new T.Vector3()),size=box.getSize(new T.Vector3()).length();home=[point,size];scene.add(model);poster.hidden=true;slot.hidden=false;notice.textContent='';loadedBytes=v.bytes;frame();stage.dataset.venue=v.id;stage.dataset.version=version;}catch(e){if(current===serial){notice.textContent='3D could not load. Showing the preview image.';console.error('Venue load failed',e);}}
+ try {const result=await loader.loadAsync('./'+v.file);if(current!==serial){dispose(result.scene);return;}const next=result.scene;let box;try{box=new T.Box3().setFromObject(next);if(box.isEmpty())throw Error('Empty venue');}catch(e){if(next)dispose(next);throw e;}model=next;const point=box.getCenter(new T.Vector3()),size=box.getSize(new T.Vector3()).length();home=[point,size];scene.add(model);poster.hidden=true;slot.hidden=false;notice.textContent='';loadedBytes=v.bytes;frame();stage.dataset.venue=v.id;stage.dataset.version=version;}catch(e){if(current===serial){notice.textContent='3D could not load. Showing the preview image.';console.error('Venue load failed',e);}}
 }
 function setURL(seen,version){
  const u=new URL(location.href);u.searchParams.set('venue',seen);
