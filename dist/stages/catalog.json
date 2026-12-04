@@ -70,5 +70,29 @@
     "file": "stages/10-aperture-r4.glb",
     "poster": "stages/10-aperture-r4.webp",
     "bytes": 22371668
+  },
+  {
+    "id": "stage-voltage-r4",
+    "title": "Voltage Yard",
+    "revision": "R4 review preview",
+    "file": "stages/09-voltage-r4.glb",
+    "poster": "stages/09-voltage-r4.webp",
+    "bytes": 20919244
+  },
+  {
+    "id": "stage-frostline-r4",
+    "title": "Frostline Exhibit",
+    "revision": "R4 review preview",
+    "file": "stages/12-frostline-r4.glb",
+    "poster": "stages/12-frostline-r4.webp",
+    "bytes": 20964296
+  },
+  {
+    "id": "stage-helio-r4",
+    "title": "Helio Observatory",
+    "revision": "R4 review preview",
+    "file": "stages/13-helio-r4.glb",
+    "poster": "stages/13-helio-r4.webp",
+    "bytes": 23929652
   }
 ]
