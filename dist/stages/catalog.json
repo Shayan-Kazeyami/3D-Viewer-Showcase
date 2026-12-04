@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "id": "stage-tidewell-r4",
+    "title": "Tidewell Research Stage",
+    "revision": "R4 review preview",
+    "file": "stages/08-tidewell-r4.glb",
+    "poster": "stages/08-tidewell-r4.webp",
+    "bytes": 21764208
+  }
+]
