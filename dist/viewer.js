@@ -4,7 +4,34 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { FAB_VENUES } from './fab-venues.js';
 const el = id => document.getElementById(id);
 const [stage,slot,select,poster,name,rev,notice,metrics] = ['stage','canvas-slot','venues','poster','name','revision','notice','metrics'].map(el);
-for(const v of FAB_VENUES){const option = document.createElement('option');option.value=v.id;option.textContent=v.title;select.add(option);}
+async function getStages(){
+ try {
+  const resp=await fetch('./stages/catalog.json',{signal:AbortSignal.timeout(3000)});
+  if(!resp.ok)return [];
+  const items=await resp.json();if(!Array.isArray(items))return [];
+  const ids=new Set();
+  return items.slice(0,80).filter(v=>{
+   const valid=v&&typeof v.id==='string'&&/^stage-[a-z0-9-]{1,65}$/.test(v.id)&&!ids.has(v.id)
+    &&typeof v.title==='string'&&v.title.trim()&&v.title.length<=100
+    &&typeof v.revision==='string'&&v.revision.length<=120
+    &&typeof v.file==='string'&&/^stages\/[a-z0-9-]+\.glb$/.test(v.file)
+    &&typeof v.poster==='string'&&/^stages\/[a-z0-9-]+\.webp$/.test(v.poster)
+    &&Number.isInteger(v.bytes)&&v.bytes>0&&v.bytes<=25000000;
+   if(valid)ids.add(v.id);
+   return !!valid;
+  });
+ }catch{return []}
+}
+function addGroup(label,items){
+ if(!items.length)return;
+ const group=document.createElement('optgroup');group.label=label;
+ for(const v of items){const option=document.createElement('option');option.value=v.id;option.textContent=v.title;group.append(option);}
+ select.append(group);
+}
+const stages=await getStages();
+const models=[...FAB_VENUES,...stages];
+addGroup('Fab venue concepts',FAB_VENUES);addGroup('Stages',stages);
+if(stages.length)el('count').textContent=FAB_VENUES.length+' venues · '+stages.length+' stages';
 let renderer, model, serial=0, loadedBytes=0, home=null, preset=false;
 const scene=new T.Scene();scene.background=new T.Color(0x23343e);
 const camera=new T.PerspectiveCamera(43,1,.025,300);
@@ -25,7 +52,7 @@ new ResizeObserver(resize).observe(stage);
 function frame(){if(!home||!controls)return;const [point,size]=home;const f=T.MathUtils.degToRad(camera.fov/2);const dist=(size*.53/Math.tan(Math.atan(Math.tan(f)*Math.min(1,camera.aspect))))*1.14;camera.position.copy(point).addScaledVector(new T.Vector3(1,.77,1.27).normalize(),dist);camera.near=Math.max(.01,dist/1000);camera.far=dist*36;camera.updateProjectionMatrix();controls.target.copy(point);controls.minDistance=dist*.12;controls.maxDistance=dist*6;controls.update();}
 const loader=new GLTFLoader();
 async function show(id){
- const v=FAB_VENUES.find(x=>x.id===id)||FAB_VENUES[0];select.value=v.id;const current=++serial;
+ const v=models.find(x=>x.id===id)||FAB_VENUES[0];select.value=v.id;const current=++serial;
  name.textContent=v.title;rev.textContent=v.revision+' · Concept preview';poster.src=v.poster;poster.hidden=false;slot.hidden=true;home=null;loadedBytes=0;
  if(model){scene.remove(model);dispose(model);model=null;}
  if(!renderer){notice.textContent='3D is unavailable on this device. Showing the preview image.';return;}
