@@ -184,6 +184,15 @@ export const FAB_VENUES = [
         "poster": "fab/fabv16-0bc832a431c1.webp",
         "bytes": 1709408,
         "sha": "516444ec9ced885e7b0419e43fb1ad904b222e96c8bcd4cc555b7cc1dd9b0bcf"
+      },
+      {
+        "key": "r02",
+        "label": "R02 - Same stall detail, fewer draw calls",
+        "revision": "R02 - Stall detail optimization",
+        "file": "fab/fabv16-ba50360ea814.glb",
+        "poster": "fab/fabv16-4ab409b314fe.webp",
+        "bytes": 1647964,
+        "sha": "ba50360ea8144dc61170d2c0d28bb2054d9b5b85140d60c14e61d55e5dddc5e8"
       }
     ]
   },
