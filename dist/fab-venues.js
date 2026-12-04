@@ -2,29 +2,29 @@ export const FAB_VENUES = [
   {
     "id": "fabv01",
     "title": "Tideglass Waterfront",
-    "revision": "W01 R3 · Restaurant and deck",
-    "file": "fab/fabv01-8254478cca94.glb",
-    "poster": "fab/fabv01.webp",
-    "bytes": 481652,
-    "sha": "8254478cca94b41fda01952c1a6807736d07e1ca12a2a50cbc943b3e4ce40fed"
+    "revision": "R2 · Fitted counter preview",
+    "file": "fab/fabv01-d487533d4c75.glb",
+    "poster": "fab/fabv01-c75b4385cd3e.webp",
+    "bytes": 8978552,
+    "sha": "d487533d4c758423f7959e083790e88ea9bef6a8b28e1217244ea72226fd3556"
   },
   {
     "id": "fabv02",
     "title": "Sports bar & billiards",
-    "revision": "W02 · Match Hall",
-    "file": "fab/fabv02-af0b3bffcece.glb",
-    "poster": "fab/fabv02.webp",
-    "bytes": 3002176,
-    "sha": "af0b3bffcecea55a565e14cc02a643cff3af5b53dae1b49081b17b281f58d525"
+    "revision": "Gridline R1 · Match Hall",
+    "file": "fab/fabv02-29fa86e7664a.glb",
+    "poster": "fab/fabv02-596922e103a2.webp",
+    "bytes": 3490228,
+    "sha": "29fa86e7664a73df640e2578b7b27485b1f8c4e0fa6f437421e43eaca3185741"
   },
   {
     "id": "fabv03",
     "title": "Live music venue",
-    "revision": "W01 · Listening room cutaway",
-    "file": "fab/fabv03-2f7f8e6fe049.glb",
-    "poster": "fab/fabv03.webp",
-    "bytes": 366816,
-    "sha": "2f7f8e6fe049b3a00676e30c42fd66c739f80a8e32e73a044b84bdd67bf22c03"
+    "revision": "R2 · Narrow Listening Room art cutaway",
+    "file": "fab/fabv03-0bf7ed353800.glb",
+    "poster": "fab/fabv03-92e712549f7b.webp",
+    "bytes": 4502860,
+    "sha": "0bf7ed353800c8ebcb7a417acab433f0405f9d0184c28b8ab3090e4d5ef8f96c"
   },
   {
     "id": "fabv04",
@@ -65,11 +65,11 @@ export const FAB_VENUES = [
   {
     "id": "fabv08",
     "title": "Rooftop lounge",
-    "revision": "W01 · Lounge garden",
-    "file": "fab/fabv08-419740d76b5a.glb",
-    "poster": "fab/fabv08.webp",
-    "bytes": 243252,
-    "sha": "419740d76b5a3dfafb70f322adcb6c947f9ac890f749fe57b89e7f7b03762cb6"
+    "revision": "Reading Lounge R1 · Long Lounge Garden",
+    "file": "fab/fabv08-6ca7b96c9165.glb",
+    "poster": "fab/fabv08-799b9f74f2e7.webp",
+    "bytes": 1632460,
+    "sha": "6ca7b96c9165b3deffc7516b39097e147321f8d55694f91afe7e097f677309cf"
   },
   {
     "id": "fabv09",
@@ -83,11 +83,11 @@ export const FAB_VENUES = [
   {
     "id": "fabv10",
     "title": "Coffee shop & bakery",
-    "revision": "W01 · Bakehouse",
-    "file": "fab/fabv10-d43f4a532bbc.glb",
-    "poster": "fab/fabv10.webp",
-    "bytes": 2244140,
-    "sha": "d43f4a532bbc603c01ecf26aeb2644a07ab510b9b48afa7de338613f6f348067"
+    "revision": "Daybreak Hero R1 · Brick Corner Bakehouse",
+    "file": "fab/fabv10-c2e550a55584.glb",
+    "poster": "fab/fabv10-cf5367b8558e.webp",
+    "bytes": 2298920,
+    "sha": "c2e550a55584704f1ad2050f21d8789032d374bc46e2b6c73ee9194fefe5ad95"
   },
   {
     "id": "fabv11",
@@ -137,11 +137,11 @@ export const FAB_VENUES = [
   {
     "id": "fabv16",
     "title": "Night market",
-    "revision": "W01 · Market court",
-    "file": "fab/fabv16-b738ccd7dd9c.glb",
-    "poster": "fab/fabv16.webp",
-    "bytes": 331500,
-    "sha": "b738ccd7dd9c8f51cdbf09f4222d44bbf3191968ca811eba323dfe7875bd26b3"
+    "revision": "W02 R1 · Ember Steam + Lime & Leaf",
+    "file": "fab/fabv16-6b53b28a78fb.glb",
+    "poster": "fab/fabv16-fbc103c646cd.webp",
+    "bytes": 1303292,
+    "sha": "6b53b28a78fb80a9ff8202eadb9a41887db9939c59ea48eb04e2dd11d543d995"
   },
   {
     "id": "fabv17",

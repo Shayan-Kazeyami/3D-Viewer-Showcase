@@ -53,7 +53,7 @@ function frame(){if(!home||!controls)return;const [point,size]=home;const f=T.Ma
 const loader=new GLTFLoader();
 async function show(id){
  const v=models.find(x=>x.id===id)||FAB_VENUES[0];select.value=v.id;const current=++serial;
- name.textContent=v.title;rev.textContent=v.revision+' · Concept preview';poster.src=v.poster;poster.hidden=false;slot.hidden=true;home=null;loadedBytes=0;
+ name.textContent=v.title;rev.textContent=v.revision+' · Concept preview';poster.src=v.poster;poster.hidden=false;slot.hidden=true;home=null;loadedBytes=0;delete stage.dataset.venue;metrics.textContent='';frames=0;old=performance.now();
  if(model){scene.remove(model);dispose(model);model=null;}
  if(!renderer){notice.textContent='3D is unavailable on this device. Showing the preview image.';return;}
  notice.textContent='Loading 3D…';
@@ -66,5 +66,5 @@ el('stats').onclick=()=>{metrics.hidden=!metrics.hidden;el('stats').setAttribute
 el('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else if(stage.requestFullscreen)await stage.requestFullscreen();}catch{notice.textContent='Fullscreen isn’t supported here.';}};
 if(!stage.requestFullscreen)el('full').hidden=true;
 let frames=0,old=performance.now();resize();
-if(renderer)renderer.setAnimationLoop(t=>{if(!model)return;controls.update();renderer.render(scene,camera);frames++;if(t-old>=750){if(!metrics.hidden){const info=renderer.info;metrics.textContent=[Math.round(1000*frames/(t-old))+' FPS',info.render.calls+' draw calls',info.render.triangles.toLocaleString()+' triangles',info.memory.textures+' GPU textures',(loadedBytes/1e6).toFixed(2)+' MB GLB'].join('\n');}old=t;frames=0;}});
+if(renderer)renderer.setAnimationLoop(t=>{if(!model)return;controls.update();renderer.render(scene,camera);frames++;if(t-old>=750){if(!metrics.hidden&&loadedBytes){const info=renderer.info;metrics.textContent=[Math.round(1000*frames/(t-old))+' FPS',info.render.calls+' draw calls',info.render.triangles.toLocaleString()+' triangles',info.memory.textures+' GPU textures',(loadedBytes/1e6).toFixed(2)+' MB GLB'].join('\n');}old=t;frames=0;}});
 show(new URLSearchParams(location.search).get('venue'));
