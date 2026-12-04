@@ -54,6 +54,15 @@ export const FAB_VENUES = [
         "poster": "fab/fabv03-125b26318eef.webp",
         "bytes": 4508588,
         "sha": "6267890964cfed9eae375bbd9fff3104d3139917dcbfe32c98dd013f91318485"
+      },
+      {
+        "key": "r03",
+        "label": "R03 - West wall study (desktop review)",
+        "revision": "R03 - Tactile Sill",
+        "file": "fab/fabv03-909229d45789.glb",
+        "poster": "fab/fabv03-e938fc7a4ee3.webp",
+        "bytes": 4614556,
+        "sha": "909229d457899d72543a840077aee1e96ea1f3a8161aa901a86643b005a8ba4d"
       }
     ]
   },
