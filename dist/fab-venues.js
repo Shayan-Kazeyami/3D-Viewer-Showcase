@@ -141,7 +141,18 @@ export const FAB_VENUES = [
     "file": "fab/fabv16-6b53b28a78fb.glb",
     "poster": "fab/fabv16-fbc103c646cd.webp",
     "bytes": 1303292,
-    "sha": "6b53b28a78fb80a9ff8202eadb9a41887db9939c59ea48eb04e2dd11d543d995"
+    "sha": "6b53b28a78fb80a9ff8202eadb9a41887db9939c59ea48eb04e2dd11d543d995",
+    "versions": [
+      {
+        "key": "r01",
+        "label": "R01 · Stall detail review",
+        "revision": "R01 · Ember Steam and Lime & Leaf",
+        "file": "fab/fabv16-516444ec9ced.glb",
+        "poster": "fab/fabv16-0bc832a431c1.webp",
+        "bytes": 1709408,
+        "sha": "516444ec9ced885e7b0419e43fb1ad904b222e96c8bcd4cc555b7cc1dd9b0bcf"
+      }
+    ]
   },
   {
     "id": "fabv17",
