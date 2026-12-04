@@ -89,15 +89,54 @@ function setVersion(base,wanted){
  versionSelect.value=picked?.key||'';
  return picked;
 }
+const comparePins={r01:'516444ec9ced885e7b0419e43fb1ad904b222e96c8bcd4cc555b7cc1dd9b0bcf',r02:'ba50360ea8144dc61170d2c0d28bb2054d9b5b85140d60c14e61d55e5dddc5e8'};
+function isComparable(id,key,sha){return id==='fabv16'&&typeof key==='string'&&Object.hasOwn(comparePins,key)&&comparePins[key]===sha;}
+let comparisonPending=null;
+let displayedComparison=null;
+function takePose(){return {position:camera.position.clone(),target:controls.target.clone(),zoom:camera.zoom,fov:camera.fov,near:camera.near,far:camera.far,minDistance:controls.minDistance,maxDistance:controls.maxDistance};}
+function carryPose(dest,version,displayed,pending,take){
+ if(!dest)return null;
+ if(displayed&&displayed!==version)return take();
+ if(pending&&pending.version!==version)return pending.pose;
+ return null;
+}
+function settleWithoutMomentum(){
+ // OrbitControls r180 clears its integrated deltas with damping temporarily disabled.
+ const damping=controls.enableDamping;controls.enableDamping=false;
+ try{controls.update();}finally{controls.enableDamping=damping;}
+}
+function applyPose(p){
+ settleWithoutMomentum();
+ camera.position.copy(p.position);controls.target.copy(p.target);
+ camera.zoom=p.zoom;camera.fov=p.fov;camera.near=p.near;camera.far=p.far;
+ controls.minDistance=p.minDistance;controls.maxDistance=p.maxDistance;
+ camera.updateProjectionMatrix();controls.update();
+}
+function resetView(){
+ if(comparisonPending){comparisonPending.pose=null;comparisonPending.reset=true;}
+ if(controls&&(displayedComparison||comparisonPending))settleWithoutMomentum();
+ frame();
+}
 async function show(id,wanted){
  const base=models.find(x=>x.id===id)||FAB_VENUES[0],pick=setVersion(base,wanted);
  const v=pick?{...base,...pick}:base;const version=pick?.key||'default';
+ const compare=isComparable(base.id,version,v.sha);
+ const pose=carryPose(compare,version,displayedComparison,comparisonPending,takePose);
+ const reset=compare&&Boolean(comparisonPending?.reset);
+ if((displayedComparison||comparisonPending)&&controls)settleWithoutMomentum();
+ comparisonPending=compare?{version,pose,reset}:null;
+ displayedComparison=null;
  select.value=base.id;const current=++serial;
  name.textContent=v.title;rev.textContent=v.revision+' · Concept preview';poster.src=v.poster;poster.hidden=false;slot.hidden=true;home=null;loadedBytes=0;delete stage.dataset.venue;delete stage.dataset.version;metrics.textContent='';frames=0;old=performance.now();
  if(model){scene.remove(model);dispose(model);model=null;}
  if(!renderer){notice.textContent='3D is unavailable on this device. Showing the preview image.';return;}
  notice.textContent='Loading 3D…';
- try {const result=await loader.loadAsync('./'+v.file);if(current!==serial){dispose(result.scene);return;}const next=result.scene;let box;try{box=new T.Box3().setFromObject(next);if(box.isEmpty())throw Error('Empty venue');}catch(e){if(next)dispose(next);throw e;}model=next;const point=box.getCenter(new T.Vector3()),size=box.getSize(new T.Vector3()).length();home=[point,size];scene.add(model);poster.hidden=true;slot.hidden=false;notice.textContent='';loadedBytes=v.bytes;frame();stage.dataset.venue=v.id;stage.dataset.version=version;}catch(e){if(current===serial){notice.textContent='3D could not load. Showing the preview image.';console.error('Venue load failed',e);}}
+ try {const result=await loader.loadAsync('./'+v.file);if(current!==serial){dispose(result.scene);return;}const next=result.scene;let box;try{box=new T.Box3().setFromObject(next);if(box.isEmpty())throw Error('Empty venue');}catch(e){if(next)dispose(next);throw e;}model=next;const point=box.getCenter(new T.Vector3()),size=box.getSize(new T.Vector3()).length();home=[point,size];scene.add(model);poster.hidden=true;slot.hidden=false;notice.textContent='';loadedBytes=v.bytes;
+ const pending=comparisonPending;comparisonPending=null;
+ if(compare&&pending?.pose) applyPose(pending.pose);
+ else {if(compare&&(pose||pending?.reset))settleWithoutMomentum();frame();}
+ displayedComparison=compare?version:null;
+ stage.dataset.venue=v.id;stage.dataset.version=version;}catch(e){if(current===serial){comparisonPending=null;displayedComparison=null;notice.textContent='3D could not load. Showing the preview image.';console.error('Venue load failed',e);}}
 }
 function setURL(seen,version){
  const u=new URL(location.href);u.searchParams.set('venue',seen);
@@ -107,7 +146,7 @@ function setURL(seen,version){
 select.addEventListener('change',()=>{setURL(select.value,'');show(select.value);});
 versionSelect.addEventListener('change',()=>{const pick=versionSelect.value;setURL(select.value,pick);show(select.value,pick);});
 el('light').onclick=()=>{preset=!preset;hemi.intensity=preset?1.35:2.15;key.intensity=preset?3.25:2.5;fill.intensity=preset?.65:1.1;key.color.set(preset?0xffd2a8:0xffe9db);el('light').textContent=preset?'Warm light':'Studio light';el('light').setAttribute('aria-pressed',String(preset));};
-el('reset').onclick=frame;
+el('reset').onclick=resetView;
 el('stats').onclick=()=>{metrics.hidden=!metrics.hidden;el('stats').setAttribute('aria-pressed',String(!metrics.hidden));};
 el('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else if(stage.requestFullscreen)await stage.requestFullscreen();}catch{notice.textContent='Fullscreen isn’t supported here.';}};
 if(!stage.requestFullscreen)el('full').hidden=true;
