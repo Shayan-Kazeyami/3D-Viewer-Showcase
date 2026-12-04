@@ -64,7 +64,18 @@ export const FAB_VENUES = [
     "file": "fab/fabv05-028c5ce95166.glb",
     "poster": "fab/fabv05.webp",
     "bytes": 347468,
-    "sha": "028c5ce95166ad31d70191806b5f1153d2c9dd7c05f754c53889aba3cab42244"
+    "sha": "028c5ce95166ad31d70191806b5f1153d2c9dd7c05f754c53889aba3cab42244",
+    "versions": [
+      {
+        "key": "r01",
+        "label": "R01 - Chai bay detail (desktop review)",
+        "revision": "R01 - Morning boil-and-pour",
+        "file": "fab/fabv05-ea97df31c3d1.glb",
+        "poster": "fab/fabv05-9c22836fe927.webp",
+        "bytes": 703300,
+        "sha": "ea97df31c3d1cab2abdc2cb968241766115b6dc738bced06a5cf23b94b8309f3"
+      }
+    ]
   },
   {
     "id": "fabv06",
@@ -73,7 +84,18 @@ export const FAB_VENUES = [
     "file": "fab/fabv06-1995cbad1e40.glb",
     "poster": "fab/fabv06.webp",
     "bytes": 1933780,
-    "sha": "1995cbad1e404437c95b0a3cf339c7f8941d6a8119f7dbaaea9ab0dfd2b9733c"
+    "sha": "1995cbad1e404437c95b0a3cf339c7f8941d6a8119f7dbaaea9ab0dfd2b9733c",
+    "versions": [
+      {
+        "key": "r01",
+        "label": "R01 - Equipment cutaway (desktop review)",
+        "revision": "R01 - Folded hood and cast grates",
+        "file": "fab/fabv06-dae3a894b38a.glb",
+        "poster": "fab/fabv06-293ed9995d1d.webp",
+        "bytes": 2062464,
+        "sha": "dae3a894b38a419175cd43177b06100f6943833895d7c7b63b2a83d60fd62428"
+      }
+    ]
   },
   {
     "id": "fabv07",
