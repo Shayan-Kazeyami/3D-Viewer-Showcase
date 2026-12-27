@@ -111,5 +111,28 @@
       "fov": 53.1301017798049
     },
     "previewLighting": "studio-only"
+  },
+  {
+    "id": "stage-wip-canopy-r3e-20261227",
+    "title": "Canopy - geometry and access cleanup (WIP)",
+    "revision": "R3e | Press room stage/route overlap correction | older recovered branch | not final",
+    "file": "stages/canopy-wip-r3e-geometry-20261227.glb",
+    "poster": "stages/canopy-wip-r3e-geometry-20261227.webp",
+    "bytes": 18423056,
+    "sha": "48c96834be9de689aeb7d90c6c8406654add8588c4f6ac1db5e05b9261222158",
+    "view": {
+      "eye": [
+        0.0,
+        4.349999904632568,
+        9.649999618530273
+      ],
+      "target": [
+        0.0,
+        3.8922293186187744,
+        -1.361891746520996
+      ],
+      "fov": 57.22092063977898
+    },
+    "previewLighting": "studio-only"
   }
 ]
