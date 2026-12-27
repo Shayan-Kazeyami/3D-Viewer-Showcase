@@ -11755,5 +11755,329 @@
         }
       ]
     }
+  },
+  {
+    "id": "stage-wip-aureline-r3h-architecture-bake-20261227",
+    "title": "Aureline - cyclorama, floor and workstations baked (WIP)",
+    "revision": "R3h | 61 floor/cove/workstation receivers baked | roof/gear/car reflections portable; grain | not final",
+    "file": "stages/aureline-wip-r3h-architecture-bake-20261227.glb",
+    "poster": "stages/aureline-wip-r3h-architecture-bake-20261227.webp",
+    "bytes": 43236084,
+    "sha": "f33b38ae7a1dbb9b0aef41bdf61f3fff60b2269ae1be7c68a777874fb4d73051",
+    "view": {
+      "eye": [
+        -8.149999618530273,
+        2.6500000953674316,
+        13.899999618530273
+      ],
+      "target": [
+        -3.700766384601593,
+        2.0377209782600403,
+        3.8586120009422302
+      ],
+      "fov": 60.68649715294092
+    },
+    "previewLighting": "studio-only",
+    "previewPBRBake": {
+      "revision": "r180-static-diffuse-rgbm-v1",
+      "maps": [
+        {
+          "texture": 26,
+          "size": [
+            2048,
+            2048
+          ],
+          "range": 8,
+          "owners": [
+            {
+              "node": 194,
+              "sourceMaterial": "R3 concrete"
+            }
+          ],
+          "label": "Aureline floor",
+          "image_sha": "04a76eb169d94d10e0d20fb76071f087609ba66910f1c8a7e94d1ec3e3032d52",
+          "actual_bake_receipt_sha": "918d55416713945647f28964702ad434e1343d6edbdd1f02e67df3e3b5617bb6"
+        },
+        {
+          "texture": 27,
+          "size": [
+            2048,
+            2048
+          ],
+          "range": 16,
+          "owners": [
+            {
+              "node": 195,
+              "sourceMaterial": "R3 cyc white"
+            }
+          ],
+          "label": "Aureline cyc_floor",
+          "image_sha": "5f9e39052c14e6e1a673c7d71b9f126f0bd7f4ea8ed0a6bb0e8ee4ae05191802",
+          "actual_bake_receipt_sha": "f2ccfadfee588f470d81212d6c215ca47e25dfe485e447f0620fa5e3003aabe0"
+        },
+        {
+          "texture": 28,
+          "size": [
+            2048,
+            2048
+          ],
+          "range": 4,
+          "owners": [
+            {
+              "node": 207,
+              "sourceMaterial": "R3 cyc white"
+            }
+          ],
+          "label": "Aureline cyc_wall",
+          "image_sha": "2f5c2708a09d76199b436f1c8b8be51749d93b23e52faf44ced40f0822c825ec",
+          "actual_bake_receipt_sha": "644fee51440569950bd62731ee47c4c4b0251af4c4c74b380badbae277e61ee2"
+        },
+        {
+          "texture": 29,
+          "size": [
+            2048,
+            2048
+          ],
+          "range": 16,
+          "owners": [
+            {
+              "node": 386,
+              "sourceMaterial": "R3 plywood"
+            },
+            {
+              "node": 819,
+              "sourceMaterial": "R3 plywood"
+            },
+            {
+              "node": 571,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 572,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 573,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 574,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 575,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 576,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 577,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 581,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 582,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 583,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 584,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 585,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 586,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 587,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 591,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 592,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 593,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 594,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 595,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 596,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 597,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 601,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 602,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 603,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 604,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 605,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 606,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 607,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 612,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 613,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 614,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 615,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 616,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 617,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 618,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 622,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 623,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 624,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 625,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 626,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 627,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 628,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 632,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 633,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 634,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 635,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 636,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 637,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 638,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 642,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 643,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 644,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 645,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 646,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 647,
+              "sourceMaterial": "R3 black fabric"
+            },
+            {
+              "node": 648,
+              "sourceMaterial": "R3 black fabric"
+            }
+          ],
+          "label": "Aureline workstation",
+          "image_sha": "6130bba4e3aaddd38778b148d3129eca84a8c74048935b87bf0918a691f10f4e",
+          "actual_bake_receipt_sha": "0efd2353d87298b8b81da747a1bd6f9079c7272db5571bcd1144bac0092b108e"
+        }
+      ]
+    }
   }
 ]
