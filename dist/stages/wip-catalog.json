@@ -47,24 +47,23 @@
   {
     "id": "stage-wip-aperture-r4-20261227",
     "title": "Aperture — studio rig (WIP)",
-    "revision": "R4 | WIP unavailable - correcting export transforms",
-    "previewStatus": "paused-transform",
-    "file": "stages/aperture-wip-r4-20261227.glb",
+    "revision": "R4 | Painted campaign | corrected export pose | 48.06 MB desktop-heavy | not final",
+    "file": "stages/aperture-wip-r4-pose-corrected-20261227.glb",
     "poster": "stages/aperture-wip-r4-20261227.webp",
-    "bytes": 41366040,
-    "sha": "f3ebb85eacf7d1e291aad96138971aae78c03f13c53dcd8ad63c05ba7ab4e614",
+    "bytes": 48059708,
+    "sha": "4d04e1aacbfb1f7c5ac5293f7493808663d7247cd4801a6d6a6df7da5821376c",
     "view": {
       "eye": [
-        1.48,
-        1.88,
-        4.64
+        1.4800000190734863,
+        1.8799999952316284,
+        4.639999866485596
       ],
       "target": [
-        -0.321032,
-        1.734463,
-        -1.0814596
+        -0.3553982973098755,
+        1.731687068939209,
+        -1.1906342506408691
       ],
-      "fov": 67.38013718
+      "fov": 67.38013718106679
     }
   },
   {
