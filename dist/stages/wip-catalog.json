@@ -12079,5 +12079,633 @@
         }
       ]
     }
+  },
+  {
+    "id": "stage-wip-frostline-r4c-layered-bake-20261228",
+    "title": "Frostline - gallery lighting and layered crystal glass (WIP)",
+    "revision": "R4c | 137 receivers baked | approximate layered glass, localized grain; mobile unverified | not final",
+    "file": "stages/frostline-wip-r4c-layered-bake-20261228.glb",
+    "poster": "stages/frostline-wip-r4c-layered-bake-20261228.webp",
+    "bytes": 63437644,
+    "sha": "7db7e3050e6c83a469fc1c84f0c1b73a18209e408745c9af8861abe3c7e54b8d",
+    "view": {
+      "eye": [
+        0.0,
+        1.8200000524520874,
+        -2.0999999046325684
+      ],
+      "target": [
+        -1.6146385561910392e-08,
+        2.073566198348999,
+        3.089259147644043
+      ],
+      "fov": 57.22092063977898
+    },
+    "previewLighting": "studio-only",
+    "previewPBRBake": {
+      "revision": "r180-static-diffuse-rgbm-v1",
+      "maps": [
+        {
+          "texture": 46,
+          "size": [
+            2048,
+            2048
+          ],
+          "range": 8,
+          "owners": [
+            {
+              "node": 494,
+              "sourceMaterial": "R4 honed graphite mineral floors"
+            },
+            {
+              "node": 495,
+              "sourceMaterial": "teal"
+            },
+            {
+              "node": 496,
+              "sourceMaterial": "teal"
+            },
+            {
+              "node": 497,
+              "sourceMaterial": "teal"
+            },
+            {
+              "node": 499,
+              "sourceMaterial": "R4 warm mineral plaster"
+            },
+            {
+              "node": 500,
+              "sourceMaterial": "R4 warm mineral plaster"
+            },
+            {
+              "node": 501,
+              "sourceMaterial": "R4 warm mineral plaster"
+            }
+          ],
+          "label": "Frostline 0 selective chart-local OIDN",
+          "image_sha": "0d5bd9c357c68bd0f3aa2fbdf4a2ca0cfef9b1aba825de9ecb815be05203eb29",
+          "actual_bake_receipt_sha": "3285306de5eb2311ecf15ac62f5bb7cb34760b927238e13a55a14593407f7455"
+        },
+        {
+          "texture": 47,
+          "size": [
+            2048,
+            2048
+          ],
+          "range": 16,
+          "owners": [
+            {
+              "node": 34,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 36,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 37,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 39,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 40,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 42,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 43,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 45,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 46,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 48,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 49,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 51,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 52,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 54,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 55,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 57,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 58,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 60,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 61,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 63,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 64,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 66,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 67,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 69,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 143,
+              "sourceMaterial": "oak"
+            },
+            {
+              "node": 144,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 145,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 146,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 147,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 148,
+              "sourceMaterial": "oak"
+            },
+            {
+              "node": 149,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 150,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 151,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 152,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 153,
+              "sourceMaterial": "oak"
+            },
+            {
+              "node": 154,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 155,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 156,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 157,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 158,
+              "sourceMaterial": "oak"
+            },
+            {
+              "node": 159,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 160,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 161,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 162,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 498,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 913,
+              "sourceMaterial": "R4 graphite mineral panel"
+            },
+            {
+              "node": 921,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 922,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 923,
+              "sourceMaterial": "R4 graphite mineral panel"
+            },
+            {
+              "node": 931,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 932,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 933,
+              "sourceMaterial": "R4 graphite mineral panel"
+            },
+            {
+              "node": 937,
+              "sourceMaterial": "R4 graphite mineral panel"
+            },
+            {
+              "node": 938,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 939,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            }
+          ],
+          "label": "Frostline 1 selective shadow-pass OIDN",
+          "image_sha": "301bb4f12c64a9e7567f8424afbc653b7c4d9d06860f5d703ddcdc15674f44e5",
+          "actual_bake_receipt_sha": "1017aa819e2f136e035061d30360d50b649cb9b79b96f6c05d39fcd5fdf8a440"
+        },
+        {
+          "texture": 48,
+          "size": [
+            2048,
+            2048
+          ],
+          "range": 16,
+          "owners": [
+            {
+              "node": 512,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 513,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 516,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 520,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 524,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 526,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 527,
+              "sourceMaterial": "felt"
+            },
+            {
+              "node": 559,
+              "sourceMaterial": "blackstone"
+            },
+            {
+              "node": 560,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 561,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 564,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 568,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 572,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 574,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 575,
+              "sourceMaterial": "felt"
+            },
+            {
+              "node": 607,
+              "sourceMaterial": "blackstone"
+            },
+            {
+              "node": 608,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 609,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 612,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 616,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 620,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 622,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 623,
+              "sourceMaterial": "felt"
+            },
+            {
+              "node": 655,
+              "sourceMaterial": "blackstone"
+            },
+            {
+              "node": 656,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 657,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 660,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 664,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 668,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 670,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 671,
+              "sourceMaterial": "felt"
+            },
+            {
+              "node": 703,
+              "sourceMaterial": "blackstone"
+            },
+            {
+              "node": 704,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 705,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 708,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 712,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 716,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 718,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 719,
+              "sourceMaterial": "felt"
+            },
+            {
+              "node": 751,
+              "sourceMaterial": "blackstone"
+            },
+            {
+              "node": 752,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 753,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 756,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 760,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 764,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 766,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 767,
+              "sourceMaterial": "felt"
+            },
+            {
+              "node": 799,
+              "sourceMaterial": "blackstone"
+            },
+            {
+              "node": 800,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 801,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 804,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 808,
+              "sourceMaterial": "deepteal"
+            },
+            {
+              "node": 812,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 814,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 815,
+              "sourceMaterial": "felt"
+            },
+            {
+              "node": 847,
+              "sourceMaterial": "blackstone"
+            },
+            {
+              "node": 848,
+              "sourceMaterial": "R4 honed warm tactile work surface"
+            },
+            {
+              "node": 849,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 850,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 855,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 856,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 857,
+              "sourceMaterial": "felt"
+            },
+            {
+              "node": 889,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 891,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 892,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 893,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 894,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 895,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 896,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 897,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 898,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 899,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 902,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 906,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            },
+            {
+              "node": 910,
+              "sourceMaterial": "R4 smoked quartercut oak"
+            }
+          ],
+          "label": "Frostline 2 corrected selective shadow-pass OIDN",
+          "image_sha": "67176a5ab4690a22ede8e21f79a6e9d26c8e653f8afabbfa5594e0f173d65775",
+          "actual_bake_receipt_sha": "4d0f17bfe823338f5e82f33f01aa136e63d685aa5b92470740f535f3737541af"
+        }
+      ]
+    },
+    "previewLayeredView": {
+      "eye": [
+        2.8299999237060547,
+        1.600000023841858,
+        2.549999952316284
+      ],
+      "target": [
+        3.9595038890838623,
+        1.1947582960128784,
+        2.550000178240771
+      ],
+      "fov": 49.27747791710745
+    }
   }
 ]
