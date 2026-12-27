@@ -47,7 +47,8 @@
   {
     "id": "stage-wip-aperture-r4-20261227",
     "title": "Aperture — studio rig (WIP)",
-    "revision": "R4 | Painted campaign set | not final | 41.37 MB desktop-heavy",
+    "revision": "R4 | WIP unavailable - correcting export transforms",
+    "previewStatus": "paused-transform",
     "file": "stages/aperture-wip-r4-20261227.glb",
     "poster": "stages/aperture-wip-r4-20261227.webp",
     "bytes": 41366040,
