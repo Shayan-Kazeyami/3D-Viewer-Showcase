@@ -10405,5 +10405,1025 @@
         }
       ]
     }
+  },
+  {
+    "id": "stage-wip-helio-r3e-shell-probe-bake-20261227",
+    "title": "Helio - shell lighting + source reflection probe (WIP)",
+    "revision": "R3E | 77 baked shell receivers; approximate single-point specular, grain; floor unbaked | not final",
+    "file": "stages/helio-wip-r3e-shell-probe-bake-20261227.glb",
+    "poster": "stages/helio-wip-r3e-shell-probe-bake-20261227.webp",
+    "bytes": 29647060,
+    "sha": "412cb85c48ec76b85f7978ca1cbc2163970472e5dcc5f4e274399cacb727048f",
+    "view": {
+      "eye": [
+        -6.150000095367432,
+        1.7999999523162842,
+        7.099999904632568
+      ],
+      "target": [
+        -2.347015142440796,
+        1.9937008619308472,
+        1.1598539352416992
+      ],
+      "fov": 51.28200968475036
+    },
+    "previewLighting": "studio-only",
+    "previewPBRBake": {
+      "revision": "r180-static-diffuse-rgbm-v1",
+      "maps": [
+        {
+          "texture": 51,
+          "size": [
+            2048,
+            2048
+          ],
+          "range": 8,
+          "owners": [
+            {
+              "node": 1,
+              "sourceMaterial": "plaster | R3"
+            },
+            {
+              "node": 2,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 3,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 4,
+              "sourceMaterial": "plaster | R3"
+            },
+            {
+              "node": 5,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 6,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 7,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 8,
+              "sourceMaterial": "plaster | R3"
+            },
+            {
+              "node": 9,
+              "sourceMaterial": "ceiling | R3"
+            },
+            {
+              "node": 11,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 14,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 16,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 18,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 20,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 21,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 24,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 26,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 28,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 30,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 31,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 34,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 36,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 38,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 40,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 41,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 44,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 46,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 48,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 50,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 51,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 54,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 56,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 58,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 60,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 61,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 64,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 66,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 68,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 70,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 71,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 74,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 76,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 78,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 80,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 81,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 84,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 86,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 88,
+              "sourceMaterial": "travertine | R3"
+            },
+            {
+              "node": 90,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 150,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 151,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 154,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 157,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 158,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 161,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 164,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 165,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 168,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 171,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 172,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 175,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 178,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 179,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 182,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 185,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 186,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 189,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 192,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 193,
+              "sourceMaterial": "teal | R3"
+            },
+            {
+              "node": 194,
+              "sourceMaterial": "darkwood | R3"
+            },
+            {
+              "node": 196,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 209,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 210,
+              "sourceMaterial": "teal | R3"
+            },
+            {
+              "node": 211,
+              "sourceMaterial": "darkwood | R3"
+            },
+            {
+              "node": 213,
+              "sourceMaterial": "darkstone | R3"
+            },
+            {
+              "node": 219,
+              "sourceMaterial": "teal | R3"
+            },
+            {
+              "node": 220,
+              "sourceMaterial": "travertine | R3"
+            }
+          ],
+          "label": "Helio shell",
+          "image_sha": "448f7e4f14e0a668cdbf0b4514e7f154915fb308968c2b205c10246ac59fdd11",
+          "actual_bake_receipt_sha": "ce663f785e139f67f4f4d30adf9ed7b425d5bb1d8e215f5d11b4622e5ec32586"
+        }
+      ]
+    },
+    "previewSourceProbe": {
+      "revision": "r180-source-probe-specular-v1",
+      "bufferView": 1445,
+      "width": 1024,
+      "height": 512,
+      "sha": "664d54a851cf4e7bda2fe4f09f62f0b907b9964b9e38e90669a1d195c0f6fb05",
+      "materials": [
+        {
+          "materialIndex": 5,
+          "name": "copper_tile | R3",
+          "metallic": 0.7799999713897705,
+          "roughness": 1
+        },
+        {
+          "materialIndex": 6,
+          "name": "brass | R3",
+          "metallic": 0.8199999928474426,
+          "roughness": 1
+        }
+      ],
+      "primitives": [
+        {
+          "node": 10,
+          "primitive": 0,
+          "materialIndex": 5
+        },
+        {
+          "node": 12,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 13,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 15,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 17,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 19,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 22,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 23,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 25,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 27,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 29,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 32,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 33,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 35,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 37,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 39,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 42,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 43,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 45,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 47,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 49,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 52,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 53,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 55,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 57,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 59,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 62,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 63,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 65,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 67,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 69,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 72,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 73,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 75,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 77,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 79,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 82,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 83,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 85,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 87,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 89,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 92,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 93,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 94,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 96,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 97,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 98,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 100,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 101,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 102,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 104,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 105,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 106,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 108,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 109,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 110,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 112,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 113,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 114,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 116,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 117,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 118,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 120,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 121,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 122,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 125,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 127,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 130,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 133,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 136,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 139,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 142,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 145,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 148,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 152,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 153,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 155,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 156,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 159,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 160,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 162,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 163,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 166,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 167,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 169,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 170,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 173,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 174,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 176,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 177,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 180,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 181,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 183,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 184,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 187,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 188,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 190,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 191,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 195,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 197,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 198,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 199,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 200,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 202,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 204,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 206,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 208,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 212,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 214,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 215,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 216,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 217,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 218,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 230,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 233,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 235,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 238,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 240,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 243,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 245,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 248,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 256,
+          "primitive": 1,
+          "materialIndex": 6
+        },
+        {
+          "node": 257,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 257,
+          "primitive": 1,
+          "materialIndex": 6
+        },
+        {
+          "node": 257,
+          "primitive": 3,
+          "materialIndex": 6
+        },
+        {
+          "node": 259,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 259,
+          "primitive": 1,
+          "materialIndex": 6
+        },
+        {
+          "node": 261,
+          "primitive": 0,
+          "materialIndex": 6
+        },
+        {
+          "node": 261,
+          "primitive": 1,
+          "materialIndex": 6
+        }
+      ],
+      "directStudioSpecularDisabled": true,
+      "environmentDiffuseDisabled": true,
+      "scope": "Source-derived single-eye HDR reflection probe, specular-only PMREM; spatial parallax and native optical equivalence not claimed."
+    }
   }
 ]
