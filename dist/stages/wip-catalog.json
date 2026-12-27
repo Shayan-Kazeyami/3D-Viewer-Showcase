@@ -1,8 +1,8 @@
 [
   {
     "id": "stage-wip-prism-r3g-20261227",
-    "title": "Prism — reference listening (WIP)",
-    "revision": "R3G · Working preview, not final",
+    "title": "Prism â€” reference listening (WIP)",
+    "revision": "R3G Â· Working preview, not final",
     "file": "stages/prism-wip-r3g-20261227.glb",
     "poster": "stages/prism-wip-r3g-20261227.webp",
     "bytes": 20419064,
@@ -23,7 +23,7 @@
   },
   {
     "id": "stage-wip-canopy-r3d-20261227",
-    "title": "Canopy — premium press briefing (WIP)",
+    "title": "Canopy â€” premium press briefing (WIP)",
     "revision": "Older recovered R3c branch, new press design | WIP, studio-only inspection",
     "file": "stages/canopy-wip-r3d-20261227.glb",
     "poster": "stages/canopy-wip-r3d-20261227.webp",
@@ -46,7 +46,7 @@
   },
   {
     "id": "stage-wip-aperture-r4-20261227",
-    "title": "Aperture — studio rig (WIP)",
+    "title": "Aperture â€” studio rig (WIP)",
     "revision": "R4 | Painted campaign | corrected export pose | 48.06 MB desktop-heavy | not final",
     "file": "stages/aperture-wip-r4-pose-corrected-20261227.glb",
     "poster": "stages/aperture-wip-r4-20261227.webp",
@@ -68,7 +68,7 @@
   },
   {
     "id": "stage-wip-meridian-r4-20261227",
-    "title": "Meridian — sculpture reader (WIP)",
+    "title": "Meridian â€” sculpture reader (WIP)",
     "revision": "R4 | Physical reader correction | 32.61 MB desktop-heavy | studio-only inspection",
     "file": "stages/meridian-wip-r4-20261227.glb",
     "poster": "stages/meridian-wip-r4-20261227.webp",
@@ -91,7 +91,7 @@
   },
   {
     "id": "stage-wip-basalt-r3g-20261227",
-    "title": "Basalt — quarry event access (WIP)",
+    "title": "Basalt â€” quarry event access (WIP)",
     "revision": "R3g | Rear access/FOH | 72.18 MB desktop-heavy | studio-only inspection",
     "file": "stages/basalt-wip-r3g-20261227.glb",
     "poster": "stages/basalt-wip-r3g-20261227.webp",
@@ -206,5 +206,71 @@
       "fov": 53.1301017798049
     },
     "previewLighting": "studio-only"
+  },
+  {
+    "id": "stage-wip-prism-r3h-expanded-pbr-bake-20261227",
+    "title": "Prism - expanded baked diffuse lighting (WIP)",
+    "revision": "R3H | Floor, ceiling, rear + 6 stage diffuse baked | portable studio specular | not final | 26.97 MB",
+    "file": "stages/prism-wip-r3h-expanded-pbr-bake-20261227.glb",
+    "poster": "stages/prism-wip-r3h-expanded-pbr-bake-20261227.webp",
+    "bytes": 26971088,
+    "sha": "8c61d2cf79122fab26edc57d956c134211950f52c8bde2593128a13cb8871ad8",
+    "view": {
+      "eye": [
+        -3.0,
+        1.7300000190734863,
+        7.349999904632568
+      ],
+      "target": [
+        -1.5563379526138306,
+        1.9561736583709717,
+        1.0941314697265625
+      ],
+      "fov": 51.28200968475036
+    },
+    "previewBakedMaterials": [
+      "STATIC_BAKE_WEB_STATIC_BAKE_FLOOR",
+      "STATIC_BAKE_WEB_STATIC_BAKE_CEILING",
+      "STATIC_BAKE_WEB_STATIC_BAKE_REAR_ABSORBER"
+    ],
+    "previewPBRBake": {
+      "revision": "r180-static-diffuse-rgbm-v1",
+      "maps": [
+        {
+          "texture": 61,
+          "size": [
+            1024,
+            1024
+          ],
+          "range": 4,
+          "owners": [
+            {
+              "node": 186,
+              "sourceMaterial": "R3E muted warm studio stage walnut"
+            },
+            {
+              "node": 398,
+              "sourceMaterial": "R3E muted warm studio stage walnut"
+            },
+            {
+              "node": 399,
+              "sourceMaterial": "R3E muted warm studio stage walnut"
+            },
+            {
+              "node": 400,
+              "sourceMaterial": "darkwood | R3"
+            },
+            {
+              "node": 401,
+              "sourceMaterial": "darkwood | R3"
+            },
+            {
+              "node": 402,
+              "sourceMaterial": "darkwood | R3"
+            }
+          ]
+        }
+      ]
+    }
   }
 ]
