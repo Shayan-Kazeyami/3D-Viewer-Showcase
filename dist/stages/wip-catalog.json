@@ -1,0 +1,24 @@
+[
+  {
+    "id": "stage-wip-prism-r3g-20261227",
+    "title": "Prism — reference listening (WIP)",
+    "revision": "R3G · Working preview, not final",
+    "file": "stages/prism-wip-r3g-20261227.glb",
+    "poster": "stages/prism-wip-r3g-20261227.webp",
+    "bytes": 20419064,
+    "sha": "ccc49d00c07984c7f792af841f1f3790d2436ff5d8f27e8fc56d12011a81ba6f",
+    "view": {
+      "eye": [
+        -3.0,
+        1.7300000190734863,
+        7.349999904632568
+      ],
+      "target": [
+        -1.5563379526138306,
+        1.9561736583709717,
+        1.0941314697265625
+      ],
+      "fov": 51.28200968475036
+    }
+  }
+]

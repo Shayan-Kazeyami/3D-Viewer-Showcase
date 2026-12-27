@@ -4,9 +4,9 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { FAB_VENUES } from './fab-venues.js';
 const el = id => document.getElementById(id);
 const [stage,slot,select,poster,name,rev,notice,metrics] = ['stage','canvas-slot','venues','poster','name','revision','notice','metrics'].map(el);
-async function getStages(){
+async function getStages(path='./stages/catalog.json'){
  try {
-  const resp=await fetch('./stages/catalog.json',{signal:AbortSignal.timeout(3000)});
+  const resp=await fetch(path,{signal:AbortSignal.timeout(3000)});
   if(!resp.ok)return [];
   const items=await resp.json();if(!Array.isArray(items))return [];
   const ids=new Set();
@@ -28,11 +28,22 @@ function addGroup(label,items){
  for(const v of items){const option=document.createElement('option');option.value=v.id;option.textContent=v.title;group.append(option);}
  select.append(group);
 }
-const stages=await getStages();
-const models=[...FAB_VENUES,...stages];
-addGroup('Fab venue concepts',FAB_VENUES);addGroup('Stages',stages);
+const [stages,provisionalWips]=await Promise.all([getStages(),getStages('./stages/wip-catalog.json')]);
+const WIP_PREFIX='stage-wip-';
+const occupied=new Set([...FAB_VENUES,...stages].map(v=>v.id));
+const wips=provisionalWips.filter(v=>v.id.startsWith(WIP_PREFIX)&&!occupied.has(v.id));
+const models=[...FAB_VENUES,...stages,...wips];
+addGroup('Fab venue concepts',FAB_VENUES);addGroup('Stages',stages);addGroup('Working previews — not final',wips);
 if(stages.length)el('count').textContent=FAB_VENUES.length+' venues · '+stages.length+' stages';
+if(wips.length)el('count').textContent+=' · '+wips.length+' working preview'+(wips.length===1?'':'s');
 let renderer, model, serial=0, loadedBytes=0, home=null, preset=false;
+let wipView=null;
+function validWipView(v){
+ const triple=a=>Array.isArray(a)&&a.length===3&&a.every(x=>typeof x==='number'&&Number.isFinite(x)&&Math.abs(x)<10000);
+ if(!v||!triple(v.eye)||!triple(v.target)||!Number.isFinite(v.fov)||v.fov<15||v.fov>100)return null;
+ if(Math.hypot(...v.eye.map((x,i)=>x-v.target[i]))<0.1)return null;
+ return v;
+}
 const scene=new T.Scene();scene.background=new T.Color(0x23343e);
 const camera=new T.PerspectiveCamera(43,1,.025,300);
 const hemi=new T.HemisphereLight(0xe6f3ff,0x9d7b67,2.15);
@@ -170,7 +181,9 @@ function resizeActiveView(){
 }
 scenicToggle.addEventListener('click',()=>{if(scenicReturn)resetView();else enterScenic();});
 new ResizeObserver(resizeActiveView).observe(stage);
-function frame(){if(!home||!controls)return;const [point,size]=home;const f=T.MathUtils.degToRad(camera.fov/2);const dist=(size*.53/Math.tan(Math.atan(Math.tan(f)*Math.min(1,camera.aspect))))*1.14;camera.position.copy(point).addScaledVector(new T.Vector3(1,.77,1.27).normalize(),dist);camera.near=Math.max(.01,dist/1000);camera.far=dist*36;camera.updateProjectionMatrix();controls.target.copy(point);controls.minDistance=dist*.12;controls.maxDistance=dist*6;controls.update();}
+function frame(){if(!home||!controls)return;const [point,size]=home;
+ if(wipView){camera.position.fromArray(wipView.eye);camera.up.set(0,1,0);camera.fov=wipView.fov;camera.near=.025;camera.far=Math.max(300,size*36);camera.updateProjectionMatrix();controls.target.fromArray(wipView.target);controls.minDistance=.1;controls.maxDistance=Math.max(20,size*6);controls.update();return;}
+ const f=T.MathUtils.degToRad(camera.fov/2);const dist=(size*.53/Math.tan(Math.atan(Math.tan(f)*Math.min(1,camera.aspect))))*1.14;camera.position.copy(point).addScaledVector(new T.Vector3(1,.77,1.27).normalize(),dist);camera.near=Math.max(.01,dist/1000);camera.far=dist*36;camera.updateProjectionMatrix();controls.target.copy(point);controls.minDistance=dist*.12;controls.maxDistance=dist*6;controls.update();}
 const loader=new GLTFLoader();
 const versionSelect=el('version-select');
 function setVersion(base,wanted){
@@ -220,6 +233,7 @@ async function show(id,wanted){
  scenicEligible=false;refreshScenicAdmission();
  const base=models.find(x=>x.id===id)||FAB_VENUES[0],pick=setVersion(base,wanted);
  const v=pick?{...base,...pick}:base;const version=pick?.key||'default';
+ if(wipView){camera.fov=43;camera.up.set(0,1,0);camera.updateProjectionMatrix();}wipView=null;
  const compare=isComparable(base.id,version,v.sha);
  const pose=carryPose(compare,version,displayedComparison,comparisonPending,takePose);
  const reset=compare&&Boolean(comparisonPending?.reset);
@@ -227,11 +241,11 @@ async function show(id,wanted){
  comparisonPending=compare?{version,pose,reset}:null;
  displayedComparison=null;
  select.value=base.id;const current=++serial;
- name.textContent=v.title;rev.textContent=v.revision+' · Concept preview';poster.src=v.poster;poster.hidden=false;slot.hidden=true;home=null;loadedBytes=0;delete stage.dataset.venue;delete stage.dataset.version;metrics.textContent='';frames=0;old=performance.now();
+ name.textContent=v.title;rev.textContent=v.revision+' · Concept preview';if(wips.some(x=>x.id===base.id))rev.textContent=v.revision+' · Portable 3D, studio lighting';poster.src=v.poster;poster.hidden=false;slot.hidden=true;home=null;loadedBytes=0;delete stage.dataset.venue;delete stage.dataset.version;metrics.textContent='';frames=0;old=performance.now();
  if(model){scene.remove(model);dispose(model);model=null;}
  if(!renderer){notice.textContent='3D is unavailable on this device. Showing the preview image.';return;}
  notice.textContent='Loading 3D…';
- try {const result=await loader.loadAsync('./'+v.file);if(current!==serial){dispose(result.scene);return;}const next=result.scene;let box;try{box=new T.Box3().setFromObject(next);if(box.isEmpty())throw Error('Empty venue');}catch(e){if(next)dispose(next);throw e;}model=next;const point=box.getCenter(new T.Vector3()),size=box.getSize(new T.Vector3()).length();home=[point,size];scene.add(model);poster.hidden=true;slot.hidden=false;notice.textContent='';loadedBytes=v.bytes;
+ try {const result=await loader.loadAsync('./'+v.file);if(current!==serial){dispose(result.scene);return;}const next=result.scene;let box;try{box=new T.Box3().setFromObject(next);if(box.isEmpty())throw Error('Empty venue');}catch(e){if(next)dispose(next);throw e;}model=next;const point=box.getCenter(new T.Vector3()),size=box.getSize(new T.Vector3()).length();home=[point,size];if(wips.some(x=>x.id===base.id))wipView=validWipView(v.view);scene.add(model);poster.hidden=true;slot.hidden=false;notice.textContent='';loadedBytes=v.bytes;
  const pending=comparisonPending;comparisonPending=null;
  if(compare&&pending?.pose) applyPose(pending.pose);
  else {if(compare&&(pose||pending?.reset))settleWithoutMomentum();frame();}
