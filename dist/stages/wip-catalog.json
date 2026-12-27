@@ -183,5 +183,28 @@
       "STATIC_BAKE_WEB_STATIC_BAKE_CEILING",
       "STATIC_BAKE_WEB_STATIC_BAKE_REAR_ABSORBER"
     ]
+  },
+  {
+    "id": "stage-wip-basalt-r4b-20261227",
+    "title": "Basalt - continuous stage stair correction (WIP)",
+    "revision": "R4b | Five-rise CAD stage stair and fascia | unbaked | not final | 72.12 MB desktop-heavy",
+    "file": "stages/basalt-wip-r4b-stage-transition-20261227.glb",
+    "poster": "stages/basalt-wip-r4b-stage-transition-20261227.webp",
+    "bytes": 72118716,
+    "sha": "6661bb81648f7ee53e8c4feb5fbecc9e8dcd244380527fdc985f023aea0bf150",
+    "view": {
+      "eye": [
+        14.0,
+        4.800000190734863,
+        18.0
+      ],
+      "target": [
+        7.7109551429748535,
+        3.687324047088623,
+        7.8407745361328125
+      ],
+      "fov": 53.1301017798049
+    },
+    "previewLighting": "studio-only"
   }
 ]
