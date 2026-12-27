@@ -363,5 +363,549 @@
         }
       ]
     }
+  },
+  {
+    "id": "stage-wip-meridian-r4-shell-bake-20261227",
+    "title": "Meridian - floor and gallery shell baked (WIP)",
+    "revision": "R4 | 124 floor and gallery shell receivers baked | portable studio specular | 38.97 MB | not final",
+    "file": "stages/meridian-wip-r4-shell-bake-20261227.glb",
+    "poster": "stages/meridian-wip-r4-shell-bake-20261227.webp",
+    "bytes": 38968872,
+    "sha": "f36072d9b132ceb926caa77b7eb374bcdbd810f081e88e3603748087978f542c",
+    "view": {
+      "eye": [
+        1.7999999523162842,
+        1.850000023841858,
+        11.5
+      ],
+      "target": [
+        0.26956915855407715,
+        2.2963755130767822,
+        2.763791084289551
+      ],
+      "fov": 53.1301017798049
+    },
+    "previewLighting": "studio-only",
+    "previewPBRBake": {
+      "revision": "r180-static-diffuse-rgbm-v1",
+      "maps": [
+        {
+          "texture": 47,
+          "size": [
+            2048,
+            2048
+          ],
+          "range": 4,
+          "owners": [
+            {
+              "node": 0,
+              "sourceMaterial": "dark"
+            },
+            {
+              "node": 7,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 8,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 9,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 10,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 11,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 12,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 13,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 14,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 15,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 16,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 17,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 18,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 19,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 20,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 21,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 22,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 23,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 24,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 25,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 26,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 27,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 28,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 29,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 30,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 31,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 32,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 33,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 34,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 35,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 36,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 37,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 38,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 39,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 40,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 41,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 42,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 43,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 44,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 45,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 46,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 47,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 48,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 49,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 50,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 51,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 52,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 53,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 54,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 55,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 56,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 57,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 58,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 59,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 60,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 61,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 62,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 63,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 64,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 65,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 66,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 67,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 68,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 69,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 70,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 71,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 72,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 73,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 74,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 75,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 76,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 77,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 78,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 79,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 80,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 81,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 82,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 83,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 84,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 85,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 86,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 87,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 88,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 89,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 90,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 91,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 92,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 93,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 94,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 95,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 96,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 97,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 98,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 99,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 100,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 101,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 102,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 103,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 104,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 105,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            },
+            {
+              "node": 106,
+              "sourceMaterial": "MR3c gallery edge honed limestone ash"
+            }
+          ]
+        },
+        {
+          "texture": 48,
+          "size": [
+            2048,
+            2048
+          ],
+          "range": 4,
+          "owners": [
+            {
+              "node": 1,
+              "sourceMaterial": "MR3 plasterwarm"
+            },
+            {
+              "node": 2,
+              "sourceMaterial": "MR3 plasterwarm"
+            },
+            {
+              "node": 3,
+              "sourceMaterial": "MR3 plasterwarm"
+            },
+            {
+              "node": 4,
+              "sourceMaterial": "MR3 plasterwarm"
+            },
+            {
+              "node": 5,
+              "sourceMaterial": "MR3 plasterwarm"
+            },
+            {
+              "node": 107,
+              "sourceMaterial": "MR3 plasterwarm"
+            },
+            {
+              "node": 108,
+              "sourceMaterial": "MR3 plasterwarm"
+            },
+            {
+              "node": 109,
+              "sourceMaterial": "MR3 plasterwarm"
+            },
+            {
+              "node": 110,
+              "sourceMaterial": "MR3 plasterwarm"
+            },
+            {
+              "node": 122,
+              "sourceMaterial": "MR3 plasterwarm"
+            },
+            {
+              "node": 128,
+              "sourceMaterial": "MR3 plasterwarm"
+            },
+            {
+              "node": 134,
+              "sourceMaterial": "MR3 plasterwarm"
+            },
+            {
+              "node": 140,
+              "sourceMaterial": "MR3 plasterwarm"
+            },
+            {
+              "node": 146,
+              "sourceMaterial": "MR3 plasterwarm"
+            },
+            {
+              "node": 176,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 178,
+              "sourceMaterial": "MR3 plasterwarm"
+            },
+            {
+              "node": 184,
+              "sourceMaterial": "MR3 plasterwarm"
+            },
+            {
+              "node": 190,
+              "sourceMaterial": "MR3 plasterwarm"
+            },
+            {
+              "node": 196,
+              "sourceMaterial": "MR3 plasterwarm"
+            },
+            {
+              "node": 202,
+              "sourceMaterial": "MR3 plasterwarm"
+            },
+            {
+              "node": 232,
+              "sourceMaterial": "MR3 creamstone"
+            },
+            {
+              "node": 274,
+              "sourceMaterial": "MR3 dustyrose"
+            },
+            {
+              "node": 343,
+              "sourceMaterial": "MR3 plasterwarm"
+            }
+          ]
+        }
+      ]
+    }
   }
 ]
