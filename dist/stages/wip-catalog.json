@@ -10241,5 +10241,169 @@
         }
       ]
     }
+  },
+  {
+    "id": "stage-wip-voltage-r3b-older-architecture-bake-20261227",
+    "title": "Voltage - older recovered museum shell baked (WIP)",
+    "revision": "Older R3b | 29 floor/wall receivers baked | portable specular; brighter/grain | 32.53 MB | not final",
+    "file": "stages/voltage-wip-r3b-older-architecture-bake-20261227.glb",
+    "poster": "stages/voltage-wip-r3b-older-architecture-bake-20261227.webp",
+    "bytes": 32526288,
+    "sha": "2de526a89f650735e87d7864ae109d974c6fa853168f2acd522e310e58626413",
+    "view": {
+      "eye": [
+        5.300000190734863,
+        2.3499999046325684,
+        -0.6000000238418579
+      ],
+      "target": [
+        -1.1063308715820312,
+        2.08307147026062,
+        -10.743358612060547
+      ],
+      "fov": 55.10562129910979
+    },
+    "previewLighting": "studio-only",
+    "previewPBRBake": {
+      "revision": "r180-static-diffuse-rgbm-v1",
+      "maps": [
+        {
+          "texture": 24,
+          "size": [
+            2048,
+            2048
+          ],
+          "range": 4,
+          "owners": [
+            {
+              "node": 0,
+              "sourceMaterial": "industrial_concrete"
+            }
+          ]
+        },
+        {
+          "texture": 25,
+          "size": [
+            2048,
+            2048
+          ],
+          "range": 4,
+          "owners": [
+            {
+              "node": 2,
+              "sourceMaterial": "powder_cream"
+            },
+            {
+              "node": 3,
+              "sourceMaterial": "powder_cream"
+            },
+            {
+              "node": 5,
+              "sourceMaterial": "powder_cream"
+            },
+            {
+              "node": 6,
+              "sourceMaterial": "industrial_brick"
+            },
+            {
+              "node": 7,
+              "sourceMaterial": "industrial_brick"
+            },
+            {
+              "node": 16,
+              "sourceMaterial": "powder_cream"
+            },
+            {
+              "node": 25,
+              "sourceMaterial": "powder_cream"
+            },
+            {
+              "node": 34,
+              "sourceMaterial": "powder_cream"
+            },
+            {
+              "node": 43,
+              "sourceMaterial": "powder_cream"
+            },
+            {
+              "node": 52,
+              "sourceMaterial": "powder_cream"
+            },
+            {
+              "node": 61,
+              "sourceMaterial": "powder_cream"
+            },
+            {
+              "node": 70,
+              "sourceMaterial": "powder_cream"
+            },
+            {
+              "node": 79,
+              "sourceMaterial": "powder_cream"
+            },
+            {
+              "node": 81,
+              "sourceMaterial": "powder_cream"
+            },
+            {
+              "node": 83,
+              "sourceMaterial": "powder_cream"
+            },
+            {
+              "node": 85,
+              "sourceMaterial": "powder_cream"
+            },
+            {
+              "node": 86,
+              "sourceMaterial": "industrial_brick"
+            },
+            {
+              "node": 87,
+              "sourceMaterial": "industrial_brick"
+            },
+            {
+              "node": 96,
+              "sourceMaterial": "powder_cream"
+            },
+            {
+              "node": 105,
+              "sourceMaterial": "powder_cream"
+            },
+            {
+              "node": 114,
+              "sourceMaterial": "powder_cream"
+            },
+            {
+              "node": 123,
+              "sourceMaterial": "powder_cream"
+            },
+            {
+              "node": 132,
+              "sourceMaterial": "powder_cream"
+            },
+            {
+              "node": 141,
+              "sourceMaterial": "powder_cream"
+            },
+            {
+              "node": 150,
+              "sourceMaterial": "powder_cream"
+            },
+            {
+              "node": 159,
+              "sourceMaterial": "powder_cream"
+            },
+            {
+              "node": 161,
+              "sourceMaterial": "powder_cream"
+            },
+            {
+              "node": 164,
+              "sourceMaterial": "powder_cream"
+            }
+          ]
+        }
+      ]
+    }
   }
 ]
