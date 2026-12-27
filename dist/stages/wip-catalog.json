@@ -134,5 +134,27 @@
       "fov": 57.22092063977898
     },
     "previewLighting": "studio-only"
+  },
+  {
+    "id": "stage-wip-prism-r3h-20261227",
+    "title": "Prism - CAD support and tread correction (WIP)",
+    "revision": "R3H | Subwoofer supports, feet and tread trim | unbaked | not final",
+    "file": "stages/prism-wip-r3h-geometry-20261227.glb",
+    "poster": "stages/prism-wip-r3h-geometry-20261227.webp",
+    "bytes": 20365056,
+    "sha": "c1c2b86b7426f7be5f74d65bf7b1db1ab8bc814055f4cd9bece88179b69fba22",
+    "view": {
+      "eye": [
+        -3.0,
+        1.7300000190734863,
+        7.349999904632568
+      ],
+      "target": [
+        -1.5563379526138306,
+        1.9561736583709717,
+        1.0941314697265625
+      ],
+      "fov": 51.28200968475036
+    }
   }
 ]
