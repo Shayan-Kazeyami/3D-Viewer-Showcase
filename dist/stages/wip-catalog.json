@@ -156,5 +156,32 @@
       ],
       "fov": 51.28200968475036
     }
+  },
+  {
+    "id": "stage-wip-prism-r3h-partial-bake-20261227",
+    "title": "Prism - partial baked lighting (WIP)",
+    "revision": "R3H | Floor, ceiling, rear absorber baked | other PBR | not final | 25.54 MB desktop-heavy",
+    "file": "stages/prism-wip-r3h-partial-bake-20261227.glb",
+    "poster": "stages/prism-wip-r3h-partial-bake-20261227.webp",
+    "bytes": 25540032,
+    "sha": "1346c29f6285b709a7f8650926aa8f25fecd4c342218bd0162b1e6b528e17aa8",
+    "view": {
+      "eye": [
+        -3.0,
+        1.7300000190734863,
+        7.349999904632568
+      ],
+      "target": [
+        -1.5563379526138306,
+        1.9561736583709717,
+        1.0941314697265625
+      ],
+      "fov": 51.28200968475036
+    },
+    "previewBakedMaterials": [
+      "STATIC_BAKE_WEB_STATIC_BAKE_FLOOR",
+      "STATIC_BAKE_WEB_STATIC_BAKE_CEILING",
+      "STATIC_BAKE_WEB_STATIC_BAKE_REAR_ABSORBER"
+    ]
   }
 ]
