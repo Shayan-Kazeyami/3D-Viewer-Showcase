@@ -1,8 +1,8 @@
 [
   {
     "id": "stage-wip-prism-r3g-20261227",
-    "title": "Prism — reference listening (WIP)",
-    "revision": "R3G · Working preview, not final",
+    "title": "Prism â€” reference listening (WIP)",
+    "revision": "R3G Â· Working preview, not final",
     "file": "stages/prism-wip-r3g-20261227.glb",
     "poster": "stages/prism-wip-r3g-20261227.webp",
     "bytes": 20419064,
@@ -20,5 +20,28 @@
       ],
       "fov": 51.28200968475036
     }
+  },
+  {
+    "id": "stage-wip-canopy-r3d-20261227",
+    "title": "Canopy — premium press briefing (WIP)",
+    "revision": "Older recovered R3c branch, new press design | WIP, studio-only inspection",
+    "file": "stages/canopy-wip-r3d-20261227.glb",
+    "poster": "stages/canopy-wip-r3d-20261227.webp",
+    "bytes": 16423588,
+    "sha": "6e62eecdf760e5c5313afccefd408c1fd27fa4d6cbd665e495971e247ea4f9b2",
+    "view": {
+      "eye": [
+        0.0,
+        4.349999904632568,
+        9.649999618530273
+      ],
+      "target": [
+        0.0,
+        3.8922293186187744,
+        -1.361891746520996
+      ],
+      "fov": 57.22092063977898
+    },
+    "previewLighting": "studio-only"
   }
 ]

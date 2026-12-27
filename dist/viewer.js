@@ -245,7 +245,7 @@ async function show(id,wanted){
  if(model){scene.remove(model);dispose(model);model=null;}
  if(!renderer){notice.textContent='3D is unavailable on this device. Showing the preview image.';return;}
  notice.textContent='Loading 3D…';
- try {const result=await loader.loadAsync('./'+v.file);if(current!==serial){dispose(result.scene);return;}const next=result.scene;let box;try{box=new T.Box3().setFromObject(next);if(box.isEmpty())throw Error('Empty venue');}catch(e){if(next)dispose(next);throw e;}model=next;const point=box.getCenter(new T.Vector3()),size=box.getSize(new T.Vector3()).length();home=[point,size];if(wips.some(x=>x.id===base.id))wipView=validWipView(v.view);scene.add(model);poster.hidden=true;slot.hidden=false;notice.textContent='';loadedBytes=v.bytes;
+ try {const result=await loader.loadAsync('./'+v.file);if(current!==serial){dispose(result.scene);return;}const next=result.scene;let box;try{box=new T.Box3().setFromObject(next);if(box.isEmpty())throw Error('Empty venue');}catch(e){if(next)dispose(next);throw e;}if(wips.some(x=>x.id===base.id)&&v.previewLighting==="studio-only")next.traverse(o=>{if(o.isLight)o.visible=false;});model=next;const point=box.getCenter(new T.Vector3()),size=box.getSize(new T.Vector3()).length();home=[point,size];if(wips.some(x=>x.id===base.id))wipView=validWipView(v.view);scene.add(model);poster.hidden=true;slot.hidden=false;notice.textContent='';loadedBytes=v.bytes;
  const pending=comparisonPending;comparisonPending=null;
  if(compare&&pending?.pose) applyPose(pending.pose);
  else {if(compare&&(pose||pending?.reset))settleWithoutMomentum();frame();}
