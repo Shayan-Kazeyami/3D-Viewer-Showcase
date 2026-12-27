@@ -1518,5 +1518,955 @@
         }
       ]
     }
+  },
+  {
+    "id": "stage-wip-prism-r3h-architecture-bake-20261227",
+    "title": "Prism - architecture diffuse baked (WIP)",
+    "revision": "R3H | 3 matte + 6 stage + 216 architecture receivers baked | portable studio specular | 43.22 MB | not final",
+    "file": "stages/prism-wip-r3h-architecture-bake-20261227.glb",
+    "poster": "stages/prism-wip-r3h-architecture-bake-20261227.webp",
+    "bytes": 43224096,
+    "sha": "5e39cd72c21ecac154b617124fd312d877a2db3607a4013a17a1680d3ce6ffa8",
+    "view": {
+      "eye": [
+        -3.0,
+        1.7300000190734863,
+        7.349999904632568
+      ],
+      "target": [
+        -1.5563379526138306,
+        1.9561736583709717,
+        1.0941314697265625
+      ],
+      "fov": 51.28200968475036
+    },
+    "previewBakedMaterials": [
+      "STATIC_BAKE_WEB_STATIC_BAKE_FLOOR",
+      "STATIC_BAKE_WEB_STATIC_BAKE_CEILING",
+      "STATIC_BAKE_WEB_STATIC_BAKE_REAR_ABSORBER"
+    ],
+    "previewPBRBake": {
+      "revision": "r180-static-diffuse-rgbm-v1",
+      "maps": [
+        {
+          "texture": 61,
+          "size": [
+            1024,
+            1024
+          ],
+          "range": 4,
+          "owners": [
+            {
+              "node": 186,
+              "sourceMaterial": "R3E muted warm studio stage walnut"
+            },
+            {
+              "node": 398,
+              "sourceMaterial": "R3E muted warm studio stage walnut"
+            },
+            {
+              "node": 399,
+              "sourceMaterial": "R3E muted warm studio stage walnut"
+            },
+            {
+              "node": 400,
+              "sourceMaterial": "darkwood | R3"
+            },
+            {
+              "node": 401,
+              "sourceMaterial": "darkwood | R3"
+            },
+            {
+              "node": 402,
+              "sourceMaterial": "darkwood | R3"
+            }
+          ]
+        },
+        {
+          "texture": 62,
+          "size": [
+            2048,
+            2048
+          ],
+          "range": 16,
+          "owners": [
+            {
+              "node": 1,
+              "sourceMaterial": "darkwood | R3"
+            },
+            {
+              "node": 2,
+              "sourceMaterial": "darkwood | R3"
+            },
+            {
+              "node": 3,
+              "sourceMaterial": "darkwood | R3"
+            },
+            {
+              "node": 4,
+              "sourceMaterial": "darkwood | R3"
+            },
+            {
+              "node": 5,
+              "sourceMaterial": "darkwood | R3"
+            },
+            {
+              "node": 9,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 11,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 13,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 15,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 17,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 19,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 21,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 23,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 25,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 27,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 29,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 31,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 33,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 35,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 37,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 39,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 41,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 43,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 45,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 47,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 49,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 51,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 53,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 55,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 57,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 59,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 61,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 63,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 65,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 67,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 69,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 71,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 73,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 75,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 77,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 79,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 81,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 83,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 85,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 87,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 89,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 91,
+              "sourceMaterial": "graphite | R3"
+            },
+            {
+              "node": 92,
+              "sourceMaterial": "graphite | R3"
+            },
+            {
+              "node": 93,
+              "sourceMaterial": "graphite | R3"
+            },
+            {
+              "node": 94,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 96,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 98,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 100,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 102,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 104,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 106,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 108,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 110,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 112,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 114,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 116,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 118,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 120,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 122,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 124,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 126,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 128,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 130,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 132,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 134,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 136,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 138,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 140,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 142,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 144,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 146,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 148,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 150,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 152,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 154,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 156,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 158,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 160,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 162,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 164,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 166,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 168,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 170,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 172,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 174,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 176,
+              "sourceMaterial": "graphite | R3"
+            },
+            {
+              "node": 177,
+              "sourceMaterial": "graphite | R3"
+            },
+            {
+              "node": 178,
+              "sourceMaterial": "graphite | R3"
+            },
+            {
+              "node": 361,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 363,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 365,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 367,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 369,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 371,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 373,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 375,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 377,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 379,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 381,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 383,
+              "sourceMaterial": "acousticblue | R3"
+            },
+            {
+              "node": 385,
+              "sourceMaterial": "acousticblue | R3"
+            }
+          ]
+        },
+        {
+          "texture": 63,
+          "size": [
+            2048,
+            2048
+          ],
+          "range": 16,
+          "owners": [
+            {
+              "node": 7,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 10,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 12,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 14,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 16,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 18,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 20,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 22,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 24,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 26,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 28,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 30,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 32,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 34,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 36,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 38,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 40,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 42,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 44,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 46,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 48,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 50,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 52,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 54,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 56,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 58,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 60,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 62,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 64,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 66,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 68,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 70,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 72,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 74,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 76,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 78,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 80,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 82,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 84,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 86,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 88,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 90,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 95,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 97,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 99,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 101,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 103,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 105,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 107,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 109,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 111,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 113,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 115,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 117,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 119,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 121,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 123,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 125,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 127,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 129,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 131,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 133,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 135,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 137,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 139,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 141,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 143,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 145,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 147,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 149,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 151,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 153,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 155,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 157,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 159,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 161,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 163,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 165,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 167,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 169,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 171,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 173,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 175,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 254,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 255,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 256,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 257,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 258,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 259,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 260,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 262,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 263,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 264,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 265,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 266,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 267,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 268,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 360,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 362,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 364,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 366,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 368,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 370,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 372,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 374,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 376,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 378,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 380,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 382,
+              "sourceMaterial": "walnut | R3"
+            },
+            {
+              "node": 384,
+              "sourceMaterial": "walnut | R3"
+            }
+          ]
+        }
+      ]
+    }
   }
 ]
