@@ -1,6 +1,7 @@
 import * as T from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from './vendor/meshopt/meshopt_decoder.mjs';
 import { FAB_VENUES } from './fab-venues.js';
 const el = id => document.getElementById(id);
 const [stage,slot,select,poster,name,rev,notice,metrics] = ['stage','canvas-slot','venues','poster','name','revision','notice','metrics'].map(el);
@@ -16,7 +17,7 @@ async function getStages(path='./stages/catalog.json'){
     &&typeof v.revision==='string'&&v.revision.length<=120
     &&typeof v.file==='string'&&/^stages\/[a-z0-9-]+\.glb$/.test(v.file)
     &&typeof v.poster==='string'&&/^stages\/[a-z0-9-]+\.webp$/.test(v.poster)
-    &&Number.isInteger(v.bytes)&&v.bytes>0&&v.bytes<=25000000;
+    &&Number.isInteger(v.bytes)&&v.bytes>0&&v.bytes<=(path==='./stages/wip-catalog.json'?80000000:25000000);
    if(valid)ids.add(v.id);
    return !!valid;
   });
@@ -184,7 +185,7 @@ new ResizeObserver(resizeActiveView).observe(stage);
 function frame(){if(!home||!controls)return;const [point,size]=home;
  if(wipView){camera.position.fromArray(wipView.eye);camera.up.set(0,1,0);camera.fov=wipView.fov;camera.near=.025;camera.far=Math.max(300,size*36);camera.updateProjectionMatrix();controls.target.fromArray(wipView.target);controls.minDistance=.1;controls.maxDistance=Math.max(20,size*6);controls.update();return;}
  const f=T.MathUtils.degToRad(camera.fov/2);const dist=(size*.53/Math.tan(Math.atan(Math.tan(f)*Math.min(1,camera.aspect))))*1.14;camera.position.copy(point).addScaledVector(new T.Vector3(1,.77,1.27).normalize(),dist);camera.near=Math.max(.01,dist/1000);camera.far=dist*36;camera.updateProjectionMatrix();controls.target.copy(point);controls.minDistance=dist*.12;controls.maxDistance=dist*6;controls.update();}
-const loader=new GLTFLoader();
+const loader=new GLTFLoader();loader.setMeshoptDecoder(MeshoptDecoder);
 const versionSelect=el('version-select');
 function setVersion(base,wanted){
  const versions=Array.isArray(base.versions)?base.versions:[];

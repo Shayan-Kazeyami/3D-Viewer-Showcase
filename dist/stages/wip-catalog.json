@@ -1,8 +1,8 @@
 [
   {
     "id": "stage-wip-prism-r3g-20261227",
-    "title": "Prism â€” reference listening (WIP)",
-    "revision": "R3G Â· Working preview, not final",
+    "title": "Prism — reference listening (WIP)",
+    "revision": "R3G · Working preview, not final",
     "file": "stages/prism-wip-r3g-20261227.glb",
     "poster": "stages/prism-wip-r3g-20261227.webp",
     "bytes": 20419064,
@@ -41,6 +41,74 @@
         -1.361891746520996
       ],
       "fov": 57.22092063977898
+    },
+    "previewLighting": "studio-only"
+  },
+  {
+    "id": "stage-wip-aperture-r4-20261227",
+    "title": "Aperture — studio rig (WIP)",
+    "revision": "R4 | Painted campaign set | not final | 41.37 MB desktop-heavy",
+    "file": "stages/aperture-wip-r4-20261227.glb",
+    "poster": "stages/aperture-wip-r4-20261227.webp",
+    "bytes": 41366040,
+    "sha": "f3ebb85eacf7d1e291aad96138971aae78c03f13c53dcd8ad63c05ba7ab4e614",
+    "view": {
+      "eye": [
+        1.48,
+        1.88,
+        4.64
+      ],
+      "target": [
+        -0.321032,
+        1.734463,
+        -1.0814596
+      ],
+      "fov": 67.38013718
+    }
+  },
+  {
+    "id": "stage-wip-meridian-r4-20261227",
+    "title": "Meridian — sculpture reader (WIP)",
+    "revision": "R4 | Physical reader correction | 32.61 MB desktop-heavy | studio-only inspection",
+    "file": "stages/meridian-wip-r4-20261227.glb",
+    "poster": "stages/meridian-wip-r4-20261227.webp",
+    "bytes": 32608824,
+    "sha": "f2aa3dca464f4cf0914fb834cc6a316be13e57a708b8abe166cce3f2ec3cf154",
+    "view": {
+      "eye": [
+        1.7999999523162842,
+        1.850000023841858,
+        11.5
+      ],
+      "target": [
+        0.26956915855407715,
+        2.2963755130767822,
+        2.763791084289551
+      ],
+      "fov": 53.1301017798049
+    },
+    "previewLighting": "studio-only"
+  },
+  {
+    "id": "stage-wip-basalt-r3g-20261227",
+    "title": "Basalt — quarry event access (WIP)",
+    "revision": "R3g | Rear access/FOH | 72.18 MB desktop-heavy | studio-only inspection",
+    "file": "stages/basalt-wip-r3g-20261227.glb",
+    "poster": "stages/basalt-wip-r3g-20261227.webp",
+    "bytes": 72179328,
+    "sha": "2824122727c413d795d61c6b67f276c6954748ffb1f34c624f58634e924e4017",
+    "view": {
+      "eye": [
+        14.0,
+        4.800000190734863,
+        18.0
+      ],
+      "target": [
+        7.7109551429748535,
+        3.687324047088623,
+        7.8407745361328125
+      ],
+      "fov": 53.1301017798049
     },
     "previewLighting": "studio-only"
   }
