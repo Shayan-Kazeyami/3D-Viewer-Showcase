@@ -272,5 +272,96 @@
         }
       ]
     }
+  },
+  {
+    "id": "stage-wip-aperture-r4-shell-bake-20261227",
+    "title": "Aperture - shell diffuse baked (WIP)",
+    "revision": "R4 | 11 floor/cyc/wall/ceiling receivers baked | portable studio specular | 61.03 MB | not final",
+    "file": "stages/aperture-wip-r4-shell-bake-20261227.glb",
+    "poster": "stages/aperture-wip-r4-shell-bake-20261227.webp",
+    "bytes": 61030100,
+    "sha": "0129241cc13262d382957b81846bed29ca67f0a0fc8c4dffcfd27bff4b9c86a4",
+    "view": {
+      "eye": [
+        1.4800000190734863,
+        1.8799999952316284,
+        4.639999866485596
+      ],
+      "target": [
+        -0.3553982973098755,
+        1.731687068939209,
+        -1.1906342506408691
+      ],
+      "fov": 67.38013718106679
+    },
+    "previewPBRBake": {
+      "revision": "r180-static-diffuse-rgbm-v1",
+      "maps": [
+        {
+          "texture": 13,
+          "size": [
+            2048,
+            2048
+          ],
+          "range": 4,
+          "owners": [
+            {
+              "node": 16,
+              "sourceMaterial": "concrete"
+            },
+            {
+              "node": 24,
+              "sourceMaterial": "white"
+            }
+          ]
+        },
+        {
+          "texture": 14,
+          "size": [
+            2048,
+            2048
+          ],
+          "range": 8,
+          "owners": [
+            {
+              "node": 17,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 18,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 19,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 20,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 21,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 22,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 23,
+              "sourceMaterial": "charcoal"
+            },
+            {
+              "node": 30,
+              "sourceMaterial": "acoustic"
+            },
+            {
+              "node": 31,
+              "sourceMaterial": "acoustic"
+            }
+          ]
+        }
+      ]
+    }
   }
 ]
