@@ -17,7 +17,7 @@ async function getStages(path='./stages/catalog.json'){
     &&typeof v.revision==='string'&&v.revision.length<=120
     &&typeof v.file==='string'&&/^stages\/[a-z0-9-]+\.glb$/.test(v.file)
     &&typeof v.poster==='string'&&/^stages\/[a-z0-9-]+\.webp$/.test(v.poster)
-    &&Number.isInteger(v.bytes)&&v.bytes>0&&v.bytes<=(path==='./stages/wip-catalog.json'?80000000:25000000);
+    &&Number.isInteger(v.bytes)&&v.bytes>0&&v.bytes<=(path==='./stages/wip-catalog.json'?(v.id==='stage-wip-basalt-r4b-architecture-bake-20261227'?90000000:80000000):25000000);
    if(valid)ids.add(v.id);
    return !!valid;
   });

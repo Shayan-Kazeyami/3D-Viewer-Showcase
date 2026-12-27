@@ -2468,5 +2468,183 @@
         }
       ]
     }
+  },
+  {
+    "id": "stage-wip-basalt-r4b-architecture-bake-20261227",
+    "title": "Basalt - stage, court and apron baked (heavy WIP)",
+    "revision": "R4b | 30 court, stage, terrace and apron receivers baked | portable specular | 80.35 MB desktop-heavy | not final",
+    "file": "stages/basalt-wip-r4b-architecture-bake-20261227.glb",
+    "poster": "stages/basalt-wip-r4b-architecture-bake-20261227.webp",
+    "bytes": 80354264,
+    "sha": "a65ec4441572f1974f2116989c36db8805b2b62fff549b38c4481db7e5aec59d",
+    "view": {
+      "eye": [
+        14.0,
+        4.800000190734863,
+        18.0
+      ],
+      "target": [
+        7.7109551429748535,
+        3.687324047088623,
+        7.8407745361328125
+      ],
+      "fov": 53.1301017798049
+    },
+    "previewLighting": "studio-only",
+    "previewPBRBake": {
+      "revision": "r180-static-diffuse-rgbm-v1",
+      "maps": [
+        {
+          "texture": 45,
+          "size": [
+            2048,
+            2048
+          ],
+          "range": 4,
+          "owners": [
+            {
+              "node": 1,
+              "sourceMaterial": "R3 concrete"
+            }
+          ]
+        },
+        {
+          "texture": 46,
+          "size": [
+            2048,
+            2048
+          ],
+          "range": 8,
+          "owners": [
+            {
+              "node": 3,
+              "sourceMaterial": "R3 timber"
+            },
+            {
+              "node": 6,
+              "sourceMaterial": "R3 concrete"
+            },
+            {
+              "node": 25,
+              "sourceMaterial": "R3 rock 2"
+            },
+            {
+              "node": 26,
+              "sourceMaterial": "R3 rock 2"
+            },
+            {
+              "node": 29,
+              "sourceMaterial": "R3 rock 2"
+            },
+            {
+              "node": 30,
+              "sourceMaterial": "R3 rock 2"
+            },
+            {
+              "node": 33,
+              "sourceMaterial": "R3 rock 2"
+            },
+            {
+              "node": 34,
+              "sourceMaterial": "R3 rock 2"
+            },
+            {
+              "node": 37,
+              "sourceMaterial": "R3 rock 2"
+            },
+            {
+              "node": 38,
+              "sourceMaterial": "R3 rock 2"
+            },
+            {
+              "node": 41,
+              "sourceMaterial": "R3 rock 2"
+            },
+            {
+              "node": 42,
+              "sourceMaterial": "R3 rock 2"
+            },
+            {
+              "node": 45,
+              "sourceMaterial": "R3 rock 2"
+            },
+            {
+              "node": 46,
+              "sourceMaterial": "R3 rock 2"
+            },
+            {
+              "node": 27,
+              "sourceMaterial": "R3 concrete"
+            },
+            {
+              "node": 31,
+              "sourceMaterial": "R3 concrete"
+            },
+            {
+              "node": 35,
+              "sourceMaterial": "R3 concrete"
+            },
+            {
+              "node": 39,
+              "sourceMaterial": "R3 concrete"
+            },
+            {
+              "node": 43,
+              "sourceMaterial": "R3 concrete"
+            },
+            {
+              "node": 47,
+              "sourceMaterial": "R3 concrete"
+            },
+            {
+              "node": 1874,
+              "sourceMaterial": "R3 concrete"
+            },
+            {
+              "node": 1875,
+              "sourceMaterial": "R3 concrete"
+            },
+            {
+              "node": 1930,
+              "sourceMaterial": "R3 dark timber"
+            },
+            {
+              "node": 1931,
+              "sourceMaterial": "R3 dark timber"
+            },
+            {
+              "node": 1932,
+              "sourceMaterial": "R3 dark timber"
+            },
+            {
+              "node": 1933,
+              "sourceMaterial": "R3 dark timber"
+            },
+            {
+              "node": 1954,
+              "sourceMaterial": "R3 dark timber"
+            },
+            {
+              "node": 2012,
+              "sourceMaterial": "R3 concrete"
+            }
+          ]
+        },
+        {
+          "texture": 47,
+          "size": [
+            2048,
+            2048
+          ],
+          "range": 2,
+          "owners": [
+            {
+              "node": 1591,
+              "sourceMaterial": "R3 terrain"
+            }
+          ]
+        }
+      ]
+    }
   }
 ]
