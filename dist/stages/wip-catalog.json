@@ -12707,5 +12707,383 @@
       ],
       "fov": 49.27747791710745
     }
+  },
+{
+  "id": "stage-wip-tidewell-r3c-older-millwork-corrected-bake-20261228",
+  "title": "Tidewell — corrected older-branch museum baked (WIP)",
+  "revision": "Older R3c | 68 baked receivers | rib overlap corrected | grain/portable glass/spec remain | technical WIP",
+  "file": "stages/tidewell-wip-r3c-older-millwork-corrected-bake-20261228.glb",
+  "poster": "stages/tidewell-wip-r3c-older-millwork-corrected-bake-20261228.webp",
+  "bytes": 31822984,
+  "sha": "247af6bbf4a10ecff8f6de751bb32cbf735c1c0d414bc5aa5cf37f38335ca310",
+  "view": {
+    "eye": [
+      0.699999988079071,
+      2.25,
+      4.400000095367432
+    ],
+    "target": [
+      -0.75589719414711,
+      2.65389484167099,
+      -6.495744168758392
+    ],
+    "fov": 59.48976604808465
+  },
+  "previewLighting": "studio-only",
+  "previewPBRBake": {
+    "revision": "r180-static-diffuse-rgbm-v1",
+    "maps": [
+      {
+        "texture": 20,
+        "size": [
+          2048,
+          2048
+        ],
+        "range": 8,
+        "owners": [
+          {
+            "node": 16,
+            "sourceMaterial": "floor"
+          },
+          {
+            "node": 31,
+            "sourceMaterial": "terrazzo"
+          },
+          {
+            "node": 35,
+            "sourceMaterial": "graphite_plinth"
+          }
+        ],
+        "label": "Tidewell corrected A",
+        "image_sha": "40ff1067cadb074f6944213241a066b3743ff8fab4f1d5ca485c450c0159952d",
+        "actual_bake_receipt_sha": "541ce7d6808437c5dcdfa65dd5698dbd6699273025c94ff242ff6b58c8dd0ba6"
+      },
+      {
+        "texture": 21,
+        "size": [
+          2048,
+          2048
+        ],
+        "range": 8,
+        "owners": [
+          {
+            "node": 17,
+            "sourceMaterial": "museum_teal"
+          },
+          {
+            "node": 18,
+            "sourceMaterial": "museum_teal"
+          },
+          {
+            "node": 19,
+            "sourceMaterial": "museum_teal"
+          },
+          {
+            "node": 20,
+            "sourceMaterial": "trim"
+          },
+          {
+            "node": 21,
+            "sourceMaterial": "museum_teal"
+          },
+          {
+            "node": 22,
+            "sourceMaterial": "museum_teal"
+          },
+          {
+            "node": 23,
+            "sourceMaterial": "museum_teal"
+          },
+          {
+            "node": 24,
+            "sourceMaterial": "trim"
+          },
+          {
+            "node": 25,
+            "sourceMaterial": "museum_teal"
+          },
+          {
+            "node": 27,
+            "sourceMaterial": "museum_teal"
+          },
+          {
+            "node": 28,
+            "sourceMaterial": "museum_teal"
+          },
+          {
+            "node": 29,
+            "sourceMaterial": "museum_teal"
+          },
+          {
+            "node": 30,
+            "sourceMaterial": "trim"
+          },
+          {
+            "node": 33,
+            "sourceMaterial": "museum_teal"
+          },
+          {
+            "node": 34,
+            "sourceMaterial": "museum_teal"
+          },
+          {
+            "node": 37,
+            "sourceMaterial": "graphite_plinth"
+          }
+        ],
+        "label": "Tidewell corrected B",
+        "image_sha": "0512cb4295b07286a6ef755bb3b08afe02264d9bc3dcffd0ecb9fb63762c13da",
+        "actual_bake_receipt_sha": "42cfc8bfcadbd60dabe642ee797fa81d2903eb0ddc57ee93f4d9e66c8e44de0a"
+      },
+      {
+        "texture": 22,
+        "size": [
+          2048,
+          2048
+        ],
+        "range": 16,
+        "owners": [
+          {
+            "node": 26,
+            "sourceMaterial": "trim"
+          },
+          {
+            "node": 32,
+            "sourceMaterial": "trim"
+          }
+        ],
+        "label": "Tidewell corrected C1",
+        "image_sha": "308def60209d9725d0592e3d5c1535da41af49492d1193d2d455dfc1eceb7bfb",
+        "actual_bake_receipt_sha": "2c0b3c4a3ff605523ee48ff724e2fdefa8875c01d5bdcd2e7c262267c957edef"
+      },
+      {
+        "texture": 23,
+        "size": [
+          2048,
+          2048
+        ],
+        "range": 512,
+        "owners": [
+          {
+            "node": 48,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 51,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 54,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 57,
+            "sourceMaterial": "museum_wood"
+          }
+        ],
+        "label": "Tidewell corrected C2A",
+        "image_sha": "db404d2d531ab923dcec5a3968ff42b6438c3b988cdd573fc138a860f2aa9b52",
+        "actual_bake_receipt_sha": "8c9c48162d41815e3671dec0a8c49c067eb2b56bb9bcbdd685757049fa7732eb"
+      },
+      {
+        "texture": 24,
+        "size": [
+          2048,
+          2048
+        ],
+        "range": 2,
+        "owners": [
+          {
+            "node": 60,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 63,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 66,
+            "sourceMaterial": "museum_wood"
+          }
+        ],
+        "label": "Tidewell corrected C2B",
+        "image_sha": "331ca07bf8f2ac943968bb01366797cb656e04e112eae9c45b5b42841ca5da0e",
+        "actual_bake_receipt_sha": "3ca799c4f0650d2ee312d4f8b5d830b8d636d4912cd6e8f76e964f19eb88cf4f"
+      },
+      {
+        "texture": 25,
+        "size": [
+          2048,
+          2048
+        ],
+        "range": 4,
+        "owners": [
+          {
+            "node": 80,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 81,
+            "sourceMaterial": "museum_teal"
+          },
+          {
+            "node": 94,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 95,
+            "sourceMaterial": "museum_teal"
+          },
+          {
+            "node": 108,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 109,
+            "sourceMaterial": "museum_teal"
+          },
+          {
+            "node": 122,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 123,
+            "sourceMaterial": "museum_teal"
+          },
+          {
+            "node": 136,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 137,
+            "sourceMaterial": "museum_teal"
+          },
+          {
+            "node": 150,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 151,
+            "sourceMaterial": "museum_teal"
+          },
+          {
+            "node": 164,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 165,
+            "sourceMaterial": "museum_teal"
+          },
+          {
+            "node": 178,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 179,
+            "sourceMaterial": "museum_teal"
+          },
+          {
+            "node": 192,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 193,
+            "sourceMaterial": "museum_teal"
+          },
+          {
+            "node": 206,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 207,
+            "sourceMaterial": "museum_teal"
+          },
+          {
+            "node": 220,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 221,
+            "sourceMaterial": "museum_teal"
+          },
+          {
+            "node": 234,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 235,
+            "sourceMaterial": "museum_teal"
+          },
+          {
+            "node": 0,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 1,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 2,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 3,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 4,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 5,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 6,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 7,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 8,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 9,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 10,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 11,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 12,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 13,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 14,
+            "sourceMaterial": "museum_wood"
+          },
+          {
+            "node": 15,
+            "sourceMaterial": "museum_wood"
+          }
+        ],
+        "label": "Tidewell corrected D",
+        "image_sha": "97f9f10b239fbe7c0402aee24473384f2e0d4cae240de13c1fd407c156d96ae4",
+        "actual_bake_receipt_sha": "183fe810884f1c44640e898a918779cc461b08b7d5346ec0ab7f3661870b5605"
+      }
+    ]
   }
+}
 ]
