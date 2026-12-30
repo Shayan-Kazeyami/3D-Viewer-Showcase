@@ -13085,5 +13085,305 @@
       }
     ]
   }
+},
+{
+  "id": "stage-wip-aperture-r5c-eightmap-webpoct16-20261230",
+  "title": "Aperture — eight-map diffuse bake (WIP)",
+  "revision": "R5c | 22 receivers, 8 diffuse maps | portable studio specular | 33.12 MB | not final",
+  "file": "stages/aperture-wip-r5c-eightmap-webpoct16-20261230.glb",
+  "poster": "stages/aperture-wip-r5c-eightmap-webpoct16-20261230.webp",
+  "bytes": 33118896,
+  "sha": "a3af33d64a5fff836e97bc07108b5e727929dcffe670daf64e1f866ed109a57a",
+  "previewPBRBake": {
+    "revision": "r180-static-diffuse-rgbm-v1",
+    "maps": [
+      {
+        "texture": 17,
+        "size": [
+          2048,
+          2048
+        ],
+        "range": 16,
+        "owners": [
+          {
+            "node": 15,
+            "primitiveMaterials": [
+              {
+                "primitive": 0,
+                "sourceMaterial": "concrete"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "texture": 18,
+        "size": [
+          2048,
+          2048
+        ],
+        "range": 16,
+        "owners": [
+          {
+            "node": 23,
+            "primitiveMaterials": [
+              {
+                "primitive": 0,
+                "sourceMaterial": "white"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "texture": 19,
+        "size": [
+          2048,
+          2048
+        ],
+        "range": 16,
+        "owners": [
+          {
+            "node": 16,
+            "primitiveMaterials": [
+              {
+                "primitive": 0,
+                "sourceMaterial": "charcoal"
+              }
+            ]
+          },
+          {
+            "node": 17,
+            "primitiveMaterials": [
+              {
+                "primitive": 0,
+                "sourceMaterial": "charcoal"
+              }
+            ]
+          },
+          {
+            "node": 18,
+            "primitiveMaterials": [
+              {
+                "primitive": 0,
+                "sourceMaterial": "charcoal"
+              }
+            ]
+          },
+          {
+            "node": 22,
+            "primitiveMaterials": [
+              {
+                "primitive": 0,
+                "sourceMaterial": "charcoal"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "texture": 20,
+        "size": [
+          1024,
+          1024
+        ],
+        "range": 32,
+        "owners": [
+          {
+            "node": 1311,
+            "primitiveMaterials": [
+              {
+                "primitive": 0,
+                "sourceMaterial": "Campaign original painted moss linen"
+              },
+              {
+                "primitive": 1,
+                "sourceMaterial": "Painted cloth folded edge"
+              }
+            ]
+          },
+          {
+            "node": 157,
+            "primitiveMaterials": [
+              {
+                "primitive": 0,
+                "sourceMaterial": "walnut"
+              }
+            ]
+          },
+          {
+            "node": 158,
+            "primitiveMaterials": [
+              {
+                "primitive": 0,
+                "sourceMaterial": "rust"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "texture": 21,
+        "size": [
+          1024,
+          1024
+        ],
+        "range": 16,
+        "owners": [
+          {
+            "node": 1350,
+            "primitiveMaterials": [
+              {
+                "primitive": 0,
+                "sourceMaterial": "Campaign charcoal honed stone"
+              }
+            ]
+          },
+          {
+            "node": 1431,
+            "primitiveMaterials": [
+              {
+                "primitive": 0,
+                "sourceMaterial": "oak"
+              }
+            ]
+          },
+          {
+            "node": 1432,
+            "primitiveMaterials": [
+              {
+                "primitive": 0,
+                "sourceMaterial": "oak"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "texture": 22,
+        "size": [
+          2048,
+          2048
+        ],
+        "range": 16,
+        "owners": [
+          {
+            "node": 0,
+            "primitiveMaterials": [
+              {
+                "primitive": 0,
+                "sourceMaterial": "fabric"
+              }
+            ]
+          },
+          {
+            "node": 1,
+            "primitiveMaterials": [
+              {
+                "primitive": 0,
+                "sourceMaterial": "fabric"
+              }
+            ]
+          },
+          {
+            "node": 29,
+            "primitiveMaterials": [
+              {
+                "primitive": 0,
+                "sourceMaterial": "acoustic"
+              }
+            ]
+          },
+          {
+            "node": 30,
+            "primitiveMaterials": [
+              {
+                "primitive": 0,
+                "sourceMaterial": "acoustic"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "texture": 23,
+        "size": [
+          2048,
+          2048
+        ],
+        "range": 16,
+        "owners": [
+          {
+            "node": 19,
+            "primitiveMaterials": [
+              {
+                "primitive": 0,
+                "sourceMaterial": "charcoal"
+              }
+            ]
+          },
+          {
+            "node": 20,
+            "primitiveMaterials": [
+              {
+                "primitive": 0,
+                "sourceMaterial": "charcoal"
+              }
+            ]
+          },
+          {
+            "node": 21,
+            "primitiveMaterials": [
+              {
+                "primitive": 0,
+                "sourceMaterial": "charcoal"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "texture": 24,
+        "size": [
+          1024,
+          1024
+        ],
+        "range": 16,
+        "owners": [
+          {
+            "node": 653,
+            "primitiveMaterials": [
+              {
+                "primitive": 0,
+                "sourceMaterial": "white"
+              }
+            ]
+          },
+          {
+            "node": 658,
+            "primitiveMaterials": [
+              {
+                "primitive": 0,
+                "sourceMaterial": "teal"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "view": {
+    "eye": [
+      1.4800000190734863,
+      1.8799999952316284,
+      4.639999866485596
+    ],
+    "target": [
+      -0.3553982973098755,
+      1.731687068939209,
+      -1.1906342506408691
+    ],
+    "fov": 67.38013718106679
+  }
 }
 ]
